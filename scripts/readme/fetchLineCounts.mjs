@@ -7,8 +7,8 @@ import { fetchJson } from "./fetchJson.mjs";
 import { openPrivateCache } from "./openPrivateCache.mjs";
 
 /**
- * Counts lines of code per language across a user's non-fork, non-archived
- * repositories: all of them (private included) when the token can list them,
+ * Counts lines of code per language across a user's non-fork
+ * repositories (archived ones included): all of them (private included) when the token can list them,
  * otherwise only the public ones. A repository is cloned and recounted only when
  * its last push time differs from the one in the cache, so hourly runs
  * normally clone nothing. Public repositories are cached in `cachePath`, which
@@ -42,7 +42,7 @@ export const fetchLineCounts = async (user, token, cachePath, privateCachePath, 
     repos.push(...batch);
     if (batch.length < 100) break;
   }
-  const wanted = repos.filter((repo) => !repo.fork && !repo.archived && !excludedRepositories.includes(repo.name) && !(repo.size > maxRepositoryKilobytes));
+  const wanted = repos.filter((repo) => !repo.fork && !excludedRepositories.includes(repo.name) && !(repo.size > maxRepositoryKilobytes));
   const previousPublic = JSON.parse(await readFile(cachePath, "utf8").catch(() => "{}"));
   const previousPrivate = privateCachePath ? openPrivateCache(await readFile(privateCachePath, "utf8").catch(() => ""), token) : {};
   const cache = {};

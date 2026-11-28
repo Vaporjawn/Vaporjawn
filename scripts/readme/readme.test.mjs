@@ -313,7 +313,7 @@ test("fetchLineCounts skips forks and excluded repos, includes private ones when
   const dir = await mkdtemp(join(tmpdir(), "lines-test-"));
   const cachePath = join(dir, "cache.json");
   const repo = (name, extra = {}) => ({ name, fork: false, archived: false, private: false, pushed_at: "t1", clone_url: `https://x/${name}.git`, ...extra });
-  const listing = async () => new Response(JSON.stringify([repo("keep"), repo("same"), repo("broken", { private: true }), repo("curated"), repo("f", { fork: true }), repo("p", { private: true }), repo("huge", { size: 5_000_000 })]));
+  const listing = async () => new Response(JSON.stringify([repo("keep"), repo("same"), repo("broken", { private: true }), repo("curated"), repo("f", { fork: true }), repo("p", { private: true }), repo("old", { archived: true }), repo("huge", { size: 5_000_000 })]));
   const urls = [];
   const recording = async (url) => { urls.push(String(url)); return listing(); };
   const cloned = [];
@@ -327,12 +327,12 @@ test("fetchLineCounts skips forks and excluded repos, includes private ones when
       clone: async (url, folder, token) => { cloned.push(`${url} ${token ?? "-"}`); if (url.includes("broken")) throw new Error("no"); },
       count: async () => new Map([["TypeScript", 30]]),
     });
-    assert.deepEqual(cloned, ["https://x/keep.git -", "https://x/broken.git TOKEN", "https://x/p.git TOKEN"]);
+    assert.deepEqual(cloned, ["https://x/keep.git -", "https://x/broken.git TOKEN", "https://x/p.git TOKEN", "https://x/old.git -"]);
     assert.ok(urls[0].includes("/user/repos?affiliation=owner&visibility=all"));
-    assert.equal(result.repositoryCount, 4);
-    assert.equal(result.totalLines, 75);
-    assert.deepEqual(result.languages.map((language) => [language.name, language.lines]), [["TypeScript", 60], ["Rust", 10], ["Go", 5]]);
-    assert.deepEqual(Object.keys(result.cache).sort(), ["keep", "same"]);
+    assert.equal(result.repositoryCount, 5);
+    assert.equal(result.totalLines, 105);
+    assert.deepEqual(result.languages.map((language) => [language.name, language.lines]), [["TypeScript", 90], ["Rust", 10], ["Go", 5]]);
+    assert.deepEqual(Object.keys(result.cache).sort(), ["keep", "old", "same"]);
     assert.deepEqual(Object.keys(result.privateCache).sort(), ["broken", "p"]);
     await assert.rejects(fetchLineCounts("u", undefined, join(dir, "none.json"), undefined, { fetchImplementation: async () => new Response("[]") }), /No lines of code/);
   } finally {

@@ -5,6 +5,20 @@
    "HTML": 209
   }
  },
+ "8-Queens": {
+  "pushedAt": "2026-08-11T00:10:27Z",
+  "counts": {
+   "HTML": 210,
+   "Java": 72
+  }
+ },
+ "8-Queens-Python-Version": {
+  "pushedAt": "2026-08-11T00:10:29Z",
+  "counts": {
+   "HTML": 216,
+   "Python": 87
+  }
+ },
  "Android-Image-Resizer": {
   "pushedAt": "2026-08-11T00:04:06Z",
   "counts": {
@@ -14,6 +28,14 @@
    "C": 55,
    "Objective-C": 553,
    "TypeScript": 22
+  }
+ },
+ "AutoHD-for-Youtube": {
+  "pushedAt": "2026-08-11T00:10:31Z",
+  "counts": {
+   "JavaScript": 158,
+   "HTML": 258,
+   "CSS": 153
   }
  },
  "awesome-esports-apis": {
@@ -37,6 +59,13 @@
    "HTML": 13,
    "CSS": 71,
    "TypeScript": 572
+  }
+ },
+ "Bank": {
+  "pushedAt": "2026-08-11T00:10:32Z",
+  "counts": {
+   "HTML": 210,
+   "Java": 105
   }
  },
  "Basic-TODO": {
@@ -69,6 +98,34 @@
    "HTML": 24
   }
  },
+ "Black-Hole-Visualization": {
+  "pushedAt": "2020-05-14T04:23:44Z",
+  "counts": {
+   "JavaScript": 102,
+   "HTML": 26
+  }
+ },
+ "Bouncing-DVD-Algorithm": {
+  "pushedAt": "2020-05-14T04:31:57Z",
+  "counts": {
+   "HTML": 23,
+   "JavaScript": 52
+  }
+ },
+ "Bubble-Sort-Visualization": {
+  "pushedAt": "2020-05-12T23:01:01Z",
+  "counts": {
+   "HTML": 13,
+   "JavaScript": 38
+  }
+ },
+ "C-Sharp-Calculator": {
+  "pushedAt": "2026-08-11T00:10:37Z",
+  "counts": {
+   "C#": 1249,
+   "HTML": 216
+  }
+ },
  "Centipawn-Loss-Calculator": {
   "pushedAt": "2026-08-10T07:32:09Z",
   "counts": {
@@ -76,6 +133,22 @@
    "HTML": 96,
    "Python": 292,
    "TypeScript": 2091
+  }
+ },
+ "Checkers": {
+  "pushedAt": "2020-03-02T07:08:27Z",
+  "counts": {
+   "HTML": 57,
+   "JavaScript": 338,
+   "CSS": 174,
+   "SCSS": 159
+  }
+ },
+ "CIS-3515": {
+  "pushedAt": "2026-08-11T00:10:39Z",
+  "counts": {
+   "Java": 2306,
+   "HTML": 216
   }
  },
  "Command-Center": {
@@ -91,9 +164,29 @@
    "Ruby": 24
   }
  },
+ "Copy-Video-at-Time-for-Twitch-FireFox": {
+  "pushedAt": "2026-08-11T00:10:41Z",
+  "counts": {
+   "JavaScript": 33,
+   "HTML": 216
+  }
+ },
  "Crescendia-releases": {
   "pushedAt": "2026-10-29T04:45:08Z",
   "counts": {}
+ },
+ "Devils-Love-Sticker-Pack": {
+  "pushedAt": "2026-08-11T00:10:43Z",
+  "counts": {
+   "HTML": 209
+  }
+ },
+ "Discord-Moosik": {
+  "pushedAt": "2026-08-11T00:11:42Z",
+  "counts": {
+   "HTML": 216,
+   "JavaScript": 1577
+  }
  },
  "DotaBot": {
   "pushedAt": "2026-08-11T00:04:17Z",
@@ -108,6 +201,27 @@
    "JavaScript": 429,
    "HTML": 216,
    "CSS": 126
+  }
+ },
+ "Drexel-Transportation-Javascript": {
+  "pushedAt": "2026-08-11T00:10:46Z",
+  "counts": {
+   "JavaScript": 2651,
+   "HTML": 278
+  }
+ },
+ "Dsxyliea": {
+  "pushedAt": "2026-08-11T00:10:48Z",
+  "counts": {
+   "JavaScript": 48,
+   "HTML": 216
+  }
+ },
+ "Duolingo-Flag-Backgrounds": {
+  "pushedAt": "2026-08-11T00:10:50Z",
+  "counts": {
+   "JavaScript": 184,
+   "HTML": 210
   }
  },
  "Emulators-Bios": {
@@ -131,6 +245,48 @@
    "TypeScript": 572
   }
  },
+ "Esperanta-Klavaro": {
+  "pushedAt": "2026-08-11T00:10:52Z",
+  "counts": {
+   "Swift": 3315,
+   "HTML": 210
+  }
+ },
+ "esperanto-analyzer": {
+  "pushedAt": "2026-08-11T00:05:05Z",
+  "counts": {
+   "JavaScript": 100,
+   "HTML": 216,
+   "Python": 3553,
+   "TypeScript": 3082
+  }
+ },
+ "esperanto-hangman": {
+  "pushedAt": "2026-10-21T19:31:05Z",
+  "counts": {
+   "JavaScript": 44,
+   "HTML": 223,
+   "Bash": 126,
+   "TypeScript": 1058,
+   "CSS": 27
+  }
+ },
+ "esperanto-page-translator": {
+  "pushedAt": "2026-08-11T00:05:08Z",
+  "counts": {
+   "JavaScript": 118,
+   "HTML": 278,
+   "PowerShell": 52,
+   "CSS": 98,
+   "TypeScript": 710
+  }
+ },
+ "Evidence.zip": {
+  "pushedAt": "2026-08-11T00:10:54Z",
+  "counts": {
+   "HTML": 215
+  }
+ },
  "extension-stale-check": {
   "pushedAt": "2026-11-26T08:45:27Z",
   "counts": {
@@ -147,6 +303,20 @@
    "TypeScript": 13318
   }
  },
+ "Fast-Food-Demo": {
+  "pushedAt": "2026-08-11T00:10:56Z",
+  "counts": {
+   "C#": 1125,
+   "HTML": 216
+  }
+ },
+ "Feel-The-Bern": {
+  "pushedAt": "2026-08-11T00:10:58Z",
+  "counts": {
+   "JavaScript": 89,
+   "HTML": 216
+  }
+ },
  "file-encryptor": {
   "pushedAt": "2026-08-11T00:05:10Z",
   "counts": {
@@ -154,6 +324,43 @@
    "JavaScript": 196,
    "HTML": 216,
    "CSS": 56
+  }
+ },
+ "FizzBuzz": {
+  "pushedAt": "2026-08-11T00:12:19Z",
+  "counts": {
+   "HTML": 210,
+   "Java": 2125
+  }
+ },
+ "Flappy-O": {
+  "pushedAt": "2026-08-11T00:11:02Z",
+  "counts": {
+   "HTML": 216,
+   "Go": 111,
+   "JavaScript": 844,
+   "CSS": 337
+  }
+ },
+ "Flattening-Nested-Arrays": {
+  "pushedAt": "2026-08-11T00:11:04Z",
+  "counts": {
+   "HTML": 210,
+   "JavaScript": 62
+  }
+ },
+ "GameBoy-Snake-Game": {
+  "pushedAt": "2026-08-11T00:11:07Z",
+  "counts": {
+   "CSS": 471,
+   "HTML": 401
+  }
+ },
+ "GOP-Candidates": {
+  "pushedAt": "2026-08-11T00:11:05Z",
+  "counts": {
+   "JavaScript": 115,
+   "HTML": 210
   }
  },
  "Graphing-Calculator": {
@@ -171,6 +378,29 @@
    "C": 432
   }
  },
+ "Hangman": {
+  "pushedAt": "2026-08-11T00:11:09Z",
+  "counts": {
+   "Java": 1522,
+   "HTML": 210
+  }
+ },
+ "Janken--Rock-Paper-Scissors": {
+  "pushedAt": "2020-06-02T02:48:12Z",
+  "counts": {
+   "HTML": 30,
+   "JavaScript": 54,
+   "CSS": 38
+  }
+ },
+ "Javascript-Calculator": {
+  "pushedAt": "2020-07-24T22:55:56Z",
+  "counts": {
+   "HTML": 39,
+   "JavaScript": 111,
+   "CSS": 50
+  }
+ },
  "JoJos-Random-Adventure": {
   "pushedAt": "2026-08-10T07:14:37Z",
   "counts": {
@@ -179,6 +409,13 @@
    "Bash": 6,
    "CSS": 162,
    "TypeScript": 6915
+  }
+ },
+ "KickUp-Coding-Challenge": {
+  "pushedAt": "2026-08-11T00:13:45Z",
+  "counts": {
+   "JavaScript": 211,
+   "HTML": 210
   }
  },
  "Klingon-Translator": {
@@ -215,6 +452,21 @@
    "TypeScript": 549
   }
  },
+ "Maze.JS": {
+  "pushedAt": "2020-03-04T04:56:54Z",
+  "counts": {
+   "JavaScript": 30212,
+   "HTML": 11
+  }
+ },
+ "Mock-Store": {
+  "pushedAt": "2020-02-27T20:20:40Z",
+  "counts": {
+   "CSS": 378,
+   "HTML": 97,
+   "JavaScript": 32994
+  }
+ },
  "Music-Files": {
   "pushedAt": "2026-08-11T00:04:30Z",
   "counts": {
@@ -226,6 +478,13 @@
   "counts": {
    "HTML": 216,
    "JavaScript": 96
+  }
+ },
+ "Number-Guessing-Bot": {
+  "pushedAt": "2020-05-14T04:39:59Z",
+  "counts": {
+   "HTML": 25,
+   "JavaScript": 26
   }
  },
  "Order-Processing-Simulator": {
@@ -244,6 +503,13 @@
    "CSS": 338,
    "HTML": 1232,
    "TypeScript": 341
+  }
+ },
+ "Password-Creator-Java": {
+  "pushedAt": "2026-08-11T00:11:15Z",
+  "counts": {
+   "HTML": 210,
+   "Java": 429
   }
  },
  "Password-Generator": {
@@ -267,6 +533,20 @@
   "counts": {
    "HTML": 216,
    "Rust": 40
+  }
+ },
+ "Prime-Number-Finder-Java": {
+  "pushedAt": "2026-08-11T00:22:24Z",
+  "counts": {
+   "HTML": 216,
+   "Java": 32
+  }
+ },
+ "Programing-and-Abstraction": {
+  "pushedAt": "2026-08-11T00:11:17Z",
+  "counts": {
+   "Java": 573,
+   "HTML": 216
   }
  },
  "Projects": {
@@ -293,6 +573,14 @@
    "CSS": 75
   }
  },
+ "React-Tac-Toe": {
+  "pushedAt": "2020-09-04T23:32:37Z",
+  "counts": {
+   "JavaScript": 15870,
+   "HTML": 62,
+   "SCSS": 54
+  }
+ },
  "README-Template": {
   "pushedAt": "2026-08-11T00:04:42Z",
   "counts": {
@@ -317,6 +605,29 @@
    "CSS": 1519
   }
  },
+ "Retro-Catch-the-Block": {
+  "pushedAt": "2020-03-02T07:09:40Z",
+  "counts": {
+   "JavaScript": 1356,
+   "HTML": 74,
+   "CSS": 18
+  }
+ },
+ "RGB-Calculator": {
+  "pushedAt": "2023-01-27T00:38:42Z",
+  "counts": {
+   "HTML": 52,
+   "JavaScript": 78,
+   "CSS": 167
+  }
+ },
+ "Save-As-Discord-Plugin": {
+  "pushedAt": "2026-08-11T00:11:19Z",
+  "counts": {
+   "JavaScript": 998,
+   "HTML": 210
+  }
+ },
  "Screen-Recorder": {
   "pushedAt": "2026-08-11T00:04:48Z",
   "counts": {
@@ -326,12 +637,26 @@
    "CSS": 37
   }
  },
+ "sensible-node": {
+  "pushedAt": "2026-08-11T00:11:32Z",
+  "counts": {
+   "TypeScript": 132,
+   "HTML": 214
+  }
+ },
  "ShortURL": {
   "pushedAt": "2026-08-10T15:49:40Z",
   "counts": {
    "JavaScript": 48,
    "TypeScript": 446,
    "Bash": 94
+  }
+ },
+ "Slot-Machine": {
+  "pushedAt": "2026-08-11T00:11:21Z",
+  "counts": {
+   "C#": 195,
+   "HTML": 216
   }
  },
  "Smash-Thumbnail-Generator": {
@@ -354,6 +679,13 @@
    "TypeScript": 5444
   }
  },
+ "SNEK": {
+  "pushedAt": "2020-03-02T07:08:52Z",
+  "counts": {
+   "JavaScript": 100,
+   "HTML": 12
+  }
+ },
  "Spell-Checker": {
   "pushedAt": "2026-10-26T00:47:04Z",
   "counts": {
@@ -364,6 +696,53 @@
    "Bash": 142
   }
  },
+ "Sud0ku": {
+  "pushedAt": "2020-03-03T07:53:46Z",
+  "counts": {
+   "HTML": 13,
+   "JavaScript": 150,
+   "Python": 310
+  }
+ },
+ "Super-Task": {
+  "pushedAt": "2026-08-11T00:11:23Z",
+  "counts": {
+   "HTML": 210,
+   "Java": 43
+  }
+ },
+ "Temple-University-Computer-Science-Resources": {
+  "pushedAt": "2026-08-11T00:11:25Z",
+  "counts": {
+   "Java": 7049,
+   "C": 3325,
+   "Objective-C": 396,
+   "HTML": 1913,
+   "JavaScript": 320,
+   "CSS": 362,
+   "Python": 693,
+   "C++": 65,
+   "TypeScript": 979,
+   "Bash": 5,
+   "SCSS": 176
+  }
+ },
+ "Tic-Tac-Toe": {
+  "pushedAt": "2020-03-16T22:39:43Z",
+  "counts": {
+   "HTML": 32,
+   "JavaScript": 79,
+   "CSS": 128
+  }
+ },
+ "tictactoe": {
+  "pushedAt": "2026-08-11T00:11:34Z",
+  "counts": {
+   "HTML": 243,
+   "JavaScript": 84,
+   "CSS": 68
+  }
+ },
  "Toki-Pona": {
   "pushedAt": "2026-10-26T00:47:42Z",
   "counts": {
@@ -371,6 +750,13 @@
    "HTML": 14,
    "CSS": 67,
    "TypeScript": 17202
+  }
+ },
+ "TowersOfHanoiUsingStack": {
+  "pushedAt": "2026-08-11T00:11:28Z",
+  "counts": {
+   "HTML": 210,
+   "Java": 82
   }
  },
  "Travel-Logger": {
@@ -387,6 +773,30 @@
   "counts": {
    "HTML": 210,
    "Python": 178
+  }
+ },
+ "Trivia-Game": {
+  "pushedAt": "2023-01-23T05:48:30Z",
+  "counts": {
+   "HTML": 59,
+   "JavaScript": 104,
+   "CSS": 81
+  }
+ },
+ "Trump-Blocker": {
+  "pushedAt": "2026-08-11T00:11:30Z",
+  "counts": {
+   "HTML": 216,
+   "JavaScript": 12,
+   "CSS": 27
+  }
+ },
+ "Typing-Speed-Caculator": {
+  "pushedAt": "2020-03-02T07:09:16Z",
+  "counts": {
+   "HTML": 18,
+   "JavaScript": 53,
+   "CSS": 57
   }
  },
  "universities": {
@@ -408,10 +818,10 @@
   }
  },
  "Vaporjawn": {
-  "pushedAt": "2026-11-28T21:02:21Z",
+  "pushedAt": "2026-11-28T21:05:38Z",
   "counts": {
    "HTML": 209,
-   "JavaScript": 2817
+   "JavaScript": 2867
   }
  },
  "Vaporjawn.github.io": {
@@ -443,6 +853,24 @@
    "HTML": 261,
    "JavaScript": 57,
    "CSS": 108
+  }
+ },
+ "websites": {
+  "pushedAt": "2026-08-11T00:11:36Z",
+  "counts": {
+   "HTML": 15401,
+   "JavaScript": 25084,
+   "CSS": 32401,
+   "SCSS": 494,
+   "Python": 10
+  }
+ },
+ "Word-Generator": {
+  "pushedAt": "2020-03-02T07:09:57Z",
+  "counts": {
+   "HTML": 34,
+   "JavaScript": 167,
+   "CSS": 60
   }
  },
  "Youtube-to-MP3": {
