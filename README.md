@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=a8ba5cb3" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,050 contributions in the last year, 172 pull requests, 96 issues, 131 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=1cc6f30e" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,065 contributions in the last year, 172 pull requests, 96 issues, 131 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=e07f513d" alt="GitHub contribution streak: 27,849 total contributions, 466 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=38b29f0b" alt="GitHub contribution streak: 27,864 total contributions, 467 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,14 +63,14 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=79f35718" alt="Top artists over the last 30 days: Future, 211 plays; Luxury Elite, 105 plays; Men I Trust, 104 plays; Drake, 64 plays; driftive dreams, 61 plays; In Love With a Ghost, 58 plays; Yeat, 58 plays; VirtualRealityDeluxe, 48 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=5d82dcf3" alt="Top artists over the last 30 days: Future, 211 plays; Men I Trust, 106 plays; Luxury Elite, 105 plays; Drake, 64 plays; driftive dreams, 61 plays; In Love With a Ghost, 58 plays; Yeat, 58 plays; VirtualRealityDeluxe, 48 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
 1. [**Future**](https://www.last.fm/music/Future): 211 plays
-2. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 105 plays
-3. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 104 plays
+2. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 106 plays
+3. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 105 plays
 4. [**Drake**](https://www.last.fm/music/Drake): 64 plays
 5. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 61 plays
 6. [**In Love With a Ghost**](https://www.last.fm/music/In+Love+With+a+Ghost): 58 plays
