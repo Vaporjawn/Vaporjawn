@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=c626bcf1" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,134 contributions in the last year, 172 pull requests, 96 issues, 131 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=6cfc0c7c" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,249 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=2086bb9d" alt="GitHub contribution streak: 27,938 total contributions, 467 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=2a68ec1e" alt="GitHub contribution streak: 28,053 total contributions, 468 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,19 +63,19 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=0a210aaa" alt="Top artists over the last 30 days: Future, 211 plays; Men I Trust, 108 plays; Luxury Elite, 105 plays; Playboi Carti, 74 plays; Drake, 64 plays; driftive dreams, 61 plays; In Love With a Ghost, 58 plays; Yeat, 58 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=0856a648" alt="Top artists over the last 30 days: Future, 211 plays; Men I Trust, 109 plays; Luxury Elite, 105 plays; Playboi Carti, 74 plays; Drake, 64 plays; driftive dreams, 61 plays; Yeat, 58 plays; In Love With a Ghost, 57 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
 1. [**Future**](https://www.last.fm/music/Future): 211 plays
-2. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 108 plays
+2. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 109 plays
 3. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 105 plays
 4. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 74 plays
 5. [**Drake**](https://www.last.fm/music/Drake): 64 plays
 6. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 61 plays
-7. [**In Love With a Ghost**](https://www.last.fm/music/In+Love+With+a+Ghost): 58 plays
-8. [**Yeat**](https://www.last.fm/music/Yeat): 58 plays
+7. [**Yeat**](https://www.last.fm/music/Yeat): 58 plays
+8. [**In Love With a Ghost**](https://www.last.fm/music/In+Love+With+a+Ghost): 57 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
@@ -103,11 +103,11 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 ### 🛠️ Recently active repositories
 
 <!-- RECENT_REPOS:START -->
+- [**better-discord-plugins**](https://github.com/Vaporjawn/better-discord-plugins): a compilation of better discord plugins [![Updated Nov 30, 2026](https://img.shields.io/badge/Nov_30%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/better-discord-plugins/commits) <sub>JavaScript</sub>
 - [**awesome-esports-apis**](https://github.com/Vaporjawn/awesome-esports-apis): Curated esports and game stats APIs: Riot, Valve, Blizzard, PandaScore, Liquipedia, OpenDota, STRATZ, SDKs, bots and datasets for League of Legends, Dota 2, VALORANT, CS2 and more. [![Updated Nov 26, 2026](https://img.shields.io/badge/Nov_26%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-esports-apis/commits) <sub>JavaScript</sub>
 - [**awesome-genealogy-dev**](https://github.com/Vaporjawn/awesome-genealogy-dev): Awesome list of verified GEDCOM parsers, family tree chart libraries, genealogy APIs \(FamilySearch, WikiTree, Geni, archives\), DNA tools, historical OCR/HTR, gazetteers, schemas and specs for genealogy developers. [![Updated Nov 26, 2026](https://img.shields.io/badge/Nov_26%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-genealogy-dev/commits) <sub>Python</sub>
 - [**env-audit**](https://github.com/Vaporjawn/env-audit): �� A comprehensive environment variable scanner and auditor for modern applications. Scans JavaScript/TypeScript, .env files, Docker Compose, GitHub Actions, and shell scripts to detect and analyze environment variable usage with framework-aware context and security insights. [![Updated Nov 26, 2026](https://img.shields.io/badge/Nov_26%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/env-audit/commits) <sub>TypeScript</sub>
 - [**RegexPlay**](https://github.com/Vaporjawn/RegexPlay): A regex playground for testing and learning regular expressions [![Updated Nov 26, 2026](https://img.shields.io/badge/Nov_26%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/RegexPlay/commits) <sub>JavaScript</sub>
-- [**eslint-plugin-one-function-per-file**](https://github.com/Vaporjawn/eslint-plugin-one-function-per-file): ESLint plugin and preset: one function per file, const arrow functions only, and a TSDoc comment on every named function. [![Updated Nov 26, 2026](https://img.shields.io/badge/Nov_26%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/eslint-plugin-one-function-per-file/commits) <sub>TypeScript</sub>
 <!-- RECENT_REPOS:END -->
 
 </td>
@@ -131,7 +131,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <div align="center">
 
-<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=2652f748" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
+<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=5375bb1f" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
 <img src="./assets/lines-of-code-languages.svg?v=1f5c3274" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
