@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=f3a8e6e9" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,318 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=6e08e26a" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,469 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=19204083" alt="GitHub contribution streak: 28,126 total contributions, 469 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=ed166401" alt="GitHub contribution streak: 28,277 total contributions, 469 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=af6d0be3" alt="Top artists over the last 30 days: Future, 210 plays; Men I Trust, 109 plays; Luxury Elite, 105 plays; Playboi Carti, 74 plays; Saturn Genesis, 72 plays; driftive dreams, 61 plays; In Love With a Ghost, 61 plays; Drake, 60 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=575ea6b4" alt="Top artists over the last 30 days: Future, 210 plays; Men I Trust, 109 plays; Luxury Elite, 105 plays; Playboi Carti, 74 plays; Saturn Genesis, 72 plays; driftive dreams, 61 plays; In Love With a Ghost, 61 plays; Drake, 60 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
@@ -131,7 +131,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <div align="center">
 
-<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=5375bb1f" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
+<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=fafecc55" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
 <img src="./assets/lines-of-code-languages.svg?v=1f5c3274" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
