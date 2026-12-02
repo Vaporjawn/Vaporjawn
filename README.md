@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=6e08e26a" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,469 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=a0c491df" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,668 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=ed166401" alt="GitHub contribution streak: 28,277 total contributions, 469 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=c0307fe9" alt="GitHub contribution streak: 28,484 total contributions, 470 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,19 +63,19 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=575ea6b4" alt="Top artists over the last 30 days: Future, 210 plays; Men I Trust, 109 plays; Luxury Elite, 105 plays; Playboi Carti, 74 plays; Saturn Genesis, 72 plays; driftive dreams, 61 plays; In Love With a Ghost, 61 plays; Drake, 60 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=8fa3ab93" alt="Top artists over the last 30 days: Future, 190 plays; Men I Trust, 111 plays; Luxury Elite, 105 plays; TVVIN_PINEZ_M4LL, 93 plays; driftive dreams, 90 plays; sleepdealer, 87 plays; Playboi Carti, 73 plays; Saturn Genesis, 72 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
-1. [**Future**](https://www.last.fm/music/Future): 210 plays
-2. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 109 plays
+1. [**Future**](https://www.last.fm/music/Future): 190 plays
+2. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 111 plays
 3. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 105 plays
-4. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 74 plays
-5. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 72 plays
-6. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 61 plays
-7. [**In Love With a Ghost**](https://www.last.fm/music/In+Love+With+a+Ghost): 61 plays
-8. [**Drake**](https://www.last.fm/music/Drake): 60 plays
+4. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 93 plays
+5. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 90 plays
+6. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 87 plays
+7. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 73 plays
+8. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 72 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
@@ -131,7 +131,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <div align="center">
 
-<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=fafecc55" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
+<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=da2e1dcc" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
 <img src="./assets/lines-of-code-languages.svg?v=1f5c3274" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
