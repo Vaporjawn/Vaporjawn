@@ -1,0 +1,159 @@
+{
+ "updatedAt": "2026-12-04T08:21:10.748Z",
+ "includesPrivate": true,
+ "totalLines": 5976792,
+ "repositoryCount": 192,
+ "repositories": {
+  "public": 114,
+  "private": 85,
+  "stars": 36,
+  "forks": 19,
+  "total": 199
+ },
+ "languages": [
+  {
+   "name": "TypeScript",
+   "lines": 2965069,
+   "percent": 49.61,
+   "color": "#3178c6"
+  },
+  {
+   "name": "Rust",
+   "lines": 1086889,
+   "percent": 18.19,
+   "color": "#dea584"
+  },
+  {
+   "name": "Swift",
+   "lines": 655288,
+   "percent": 10.96,
+   "color": "#F05138"
+  },
+  {
+   "name": "JavaScript",
+   "lines": 483481,
+   "percent": 8.09,
+   "color": "#f1e05a"
+  },
+  {
+   "name": "HTML",
+   "lines": 185238,
+   "percent": 3.1,
+   "color": "#e34c26"
+  },
+  {
+   "name": "CSS",
+   "lines": 165834,
+   "percent": 2.77,
+   "color": "#663399"
+  },
+  {
+   "name": "Python",
+   "lines": 163762,
+   "percent": 2.74,
+   "color": "#3572A5"
+  },
+  {
+   "name": "C",
+   "lines": 70470,
+   "percent": 1.18,
+   "color": "#555555"
+  },
+  {
+   "name": "Dart",
+   "lines": 66716,
+   "percent": 1.12,
+   "color": "#00B4AB"
+  },
+  {
+   "name": "C++",
+   "lines": 41493,
+   "percent": 0.69,
+   "color": "#f34b7d"
+  },
+  {
+   "name": "SQL",
+   "lines": 27303,
+   "percent": 0.46,
+   "color": "#e38c00"
+  },
+  {
+   "name": "Java",
+   "lines": 17786,
+   "percent": 0.3,
+   "color": "#b07219"
+  },
+  {
+   "name": "Bash",
+   "lines": 12488,
+   "percent": 0.21,
+   "color": null
+  },
+  {
+   "name": "SCSS",
+   "lines": 11774,
+   "percent": 0.2,
+   "color": "#c6538c"
+  },
+  {
+   "name": "Kotlin",
+   "lines": 4885,
+   "percent": 0.08,
+   "color": "#A97BFF"
+  },
+  {
+   "name": "PowerShell",
+   "lines": 4676,
+   "percent": 0.08,
+   "color": "#012456"
+  },
+  {
+   "name": "Vue.js",
+   "lines": 3697,
+   "percent": 0.06,
+   "color": null
+  },
+  {
+   "name": "C#",
+   "lines": 2875,
+   "percent": 0.05,
+   "color": "#178600"
+  },
+  {
+   "name": "Objective-C",
+   "lines": 2864,
+   "percent": 0.05,
+   "color": "#438eff"
+  },
+  {
+   "name": "PHP",
+   "lines": 2070,
+   "percent": 0.03,
+   "color": "#4F5D95"
+  },
+  {
+   "name": "Lua",
+   "lines": 1842,
+   "percent": 0.03,
+   "color": "#000080"
+  },
+  {
+   "name": "Go",
+   "lines": 153,
+   "percent": 0,
+   "color": "#00ADD8"
+  },
+  {
+   "name": "Less",
+   "lines": 115,
+   "percent": 0,
+   "color": "#1d365d"
+  },
+  {
+   "name": "Ruby",
+   "lines": 24,
+   "percent": 0,
+   "color": "#701516"
+  }
+ ]
+}
