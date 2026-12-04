@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=758de02d" alt="Victor Williams&#39;s GitHub stats: 34 stars, 16,839 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=23c12545" alt="Victor Williams&#39;s GitHub stats: 34 stars, 17,027 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=010537a8" alt="GitHub contribution streak: 28,670 total contributions, 471 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=60b16fd9" alt="GitHub contribution streak: 28,775 total contributions, 472 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,19 +63,19 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=fc6b9d47" alt="Top artists over the last 30 days: Future, 158 plays; Men I Trust, 141 plays; Luxury Elite, 105 plays; TVVIN_PINEZ_M4LL, 93 plays; driftive dreams, 90 plays; sleepdealer, 87 plays; Drake, 82 plays; Playboi Carti, 75 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=ac8d80a9" alt="Top artists over the last 30 days: Future, 163 plays; Men I Trust, 142 plays; Luxury Elite, 105 plays; TVVIN_PINEZ_M4LL, 93 plays; driftive dreams, 90 plays; sleepdealer, 88 plays; Drake, 83 plays; Playboi Carti, 76 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
-1. [**Future**](https://www.last.fm/music/Future): 158 plays
-2. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 141 plays
+1. [**Future**](https://www.last.fm/music/Future): 163 plays
+2. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 142 plays
 3. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 105 plays
 4. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 93 plays
 5. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 90 plays
-6. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 87 plays
-7. [**Drake**](https://www.last.fm/music/Drake): 82 plays
-8. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 75 plays
+6. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 88 plays
+7. [**Drake**](https://www.last.fm/music/Drake): 83 plays
+8. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 76 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
@@ -103,11 +103,11 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 ### 🛠️ Recently active repositories
 
 <!-- RECENT_REPOS:START -->
-- [**awesome-genealogy-dev**](https://github.com/Vaporjawn/awesome-genealogy-dev): Awesome list of verified GEDCOM parsers, family tree chart libraries, genealogy APIs \(FamilySearch, WikiTree, Geni, archives\), DNA tools, historical OCR/HTR, gazetteers, schemas and specs for genealogy developers. [![Updated Nov 30, 2026](https://img.shields.io/badge/Nov_30%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-genealogy-dev/commits) <sub>Python</sub>
-- [**better-discord-plugins**](https://github.com/Vaporjawn/better-discord-plugins): a compilation of better discord plugins [![Updated Nov 30, 2026](https://img.shields.io/badge/Nov_30%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/better-discord-plugins/commits) <sub>JavaScript</sub>
-- [**awesome-esports-apis**](https://github.com/Vaporjawn/awesome-esports-apis): Curated esports and game stats APIs: Riot, Valve, Blizzard, PandaScore, Liquipedia, OpenDota, STRATZ, SDKs, bots and datasets for League of Legends, Dota 2, VALORANT, CS2 and more. [![Updated Nov 26, 2026](https://img.shields.io/badge/Nov_26%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-esports-apis/commits) <sub>JavaScript</sub>
-- [**env-audit**](https://github.com/Vaporjawn/env-audit): �� A comprehensive environment variable scanner and auditor for modern applications. Scans JavaScript/TypeScript, .env files, Docker Compose, GitHub Actions, and shell scripts to detect and analyze environment variable usage with framework-aware context and security insights. [![Updated Nov 26, 2026](https://img.shields.io/badge/Nov_26%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/env-audit/commits) <sub>TypeScript</sub>
-- [**RegexPlay**](https://github.com/Vaporjawn/RegexPlay): A regex playground for testing and learning regular expressions [![Updated Nov 26, 2026](https://img.shields.io/badge/Nov_26%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/RegexPlay/commits) <sub>JavaScript</sub>
+- [**Vaporjawn.github.io**](https://github.com/Vaporjawn/Vaporjawn.github.io): my personal website [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Vaporjawn.github.io/commits) <sub>TypeScript</sub>
+- [**Conways-Lyfe**](https://github.com/Vaporjawn/Conways-Lyfe): Conway's Game of Life remade in Ruby [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Conways-Lyfe/commits) <sub>Gherkin</sub>
+- [**.github**](https://github.com/Vaporjawn/.github): Config files for my GitHub profile. https://github.com/Vaporjawn [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/.github/commits)
+- [**Command-Center**](https://github.com/Vaporjawn/Command-Center) [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Command-Center/commits)
+- [**Crescendia-releases**](https://github.com/Vaporjawn/Crescendia-releases): Installers for Crescendia [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Crescendia-releases/commits)
 <!-- RECENT_REPOS:END -->
 
 </td>
@@ -131,7 +131,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <div align="center">
 
-<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=3e35a496" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
+<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=2c9c1a40" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
 <img src="./assets/lines-of-code-languages.svg?v=1f5c3274" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
