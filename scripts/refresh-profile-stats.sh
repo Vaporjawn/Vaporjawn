@@ -18,5 +18,6 @@ if [ -z "$(git status --porcelain -- README.md assets/)" ]; then
 fi
 git add -- README.md assets/
 git -c commit.gpgsign=false commit --quiet -m "Update README sections and profile stats"
-git push --quiet origin HEAD:main
+# Push with the token in the URL so no credential helper or keychain prompt is needed under launchd.
+git push --quiet "https://x-access-token:${TOKEN}@github.com/Vaporjawn/Vaporjawn.git" HEAD:main
 echo "Pushed."
