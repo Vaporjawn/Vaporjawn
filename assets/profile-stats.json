@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-04T18:27:02.485Z",
+ "updatedAt": "2026-12-04T19:27:26.748Z",
  "includesPrivate": true,
- "totalLines": 6033285,
+ "totalLines": 6036076,
  "repositoryCount": 192,
  "repositories": {
   "public": 114,
@@ -13,14 +13,14 @@
  "languages": [
   {
    "name": "TypeScript",
-   "lines": 2965248,
-   "percent": 49.15,
+   "lines": 2967748,
+   "percent": 49.17,
    "color": "#3178c6"
   },
   {
    "name": "Rust",
    "lines": 1143105,
-   "percent": 18.95,
+   "percent": 18.94,
    "color": "#dea584"
   },
   {
@@ -31,13 +31,13 @@
   },
   {
    "name": "JavaScript",
-   "lines": 483481,
+   "lines": 483661,
    "percent": 8.01,
    "color": "#f1e05a"
   },
   {
    "name": "HTML",
-   "lines": 185238,
+   "lines": 185349,
    "percent": 3.07,
    "color": "#e34c26"
   },
@@ -50,7 +50,7 @@
   {
    "name": "Python",
    "lines": 163837,
-   "percent": 2.72,
+   "percent": 2.71,
    "color": "#3572A5"
   },
   {
