@@ -313,7 +313,7 @@ test("fetchLineCounts skips forks and excluded repos, includes private ones when
   const dir = await mkdtemp(join(tmpdir(), "lines-test-"));
   const cachePath = join(dir, "cache.json");
   const repo = (name, extra = {}) => ({ name, fork: false, archived: false, private: false, pushed_at: "t1", clone_url: `https://x/${name}.git`, ...extra });
-  const listing = async () => new Response(JSON.stringify([repo("keep"), repo("same"), repo("broken", { private: true }), repo("curated"), repo("f", { fork: true }), repo("p", { private: true }), repo("old", { archived: true }), repo("huge", { size: 5_000_000 })]));
+  const listing = async () => new Response(JSON.stringify([repo("keep", { stargazers_count: 3, forks_count: 1 }), repo("same"), repo("broken", { private: true }), repo("curated"), repo("f", { fork: true }), repo("p", { private: true }), repo("old", { archived: true }), repo("huge", { size: 5_000_000 })]));
   const urls = [];
   const recording = async (url) => { urls.push(String(url)); return listing(); };
   const cloned = [];
@@ -331,6 +331,8 @@ test("fetchLineCounts skips forks and excluded repos, includes private ones when
     assert.ok(urls[0].includes("/user/repos?affiliation=owner&visibility=all"));
     assert.equal(result.repositoryCount, 5);
     assert.equal(result.totalLines, 105);
+    // Totals cover every non-fork repository the token sees (private included), before the exclusion filters.
+    assert.deepEqual(result.repositoryTotals, { public: 5, private: 2, stars: 3, forks: 1 });
     assert.deepEqual(result.languages.map((language) => [language.name, language.lines]), [["TypeScript", 90], ["Rust", 10], ["Go", 5]]);
     assert.deepEqual(Object.keys(result.cache).sort(), ["keep", "old", "same"]);
     assert.deepEqual(Object.keys(result.privateCache).sort(), ["broken", "p"]);

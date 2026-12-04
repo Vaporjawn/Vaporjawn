@@ -27,6 +27,7 @@ const main = async () => {
     steamSvgHref: "./assets/steam-games.svg",
     linesSvgPath: fileURLToPath(new URL("../assets/lines-of-code-languages.svg", import.meta.url)),
     linesSvgHref: "./assets/lines-of-code-languages.svg",
+    linesJsonPath: fileURLToPath(new URL("../assets/profile-stats.json", import.meta.url)),
     linesExcludedRepositories: [
       "better-discord-themes", // a curated collection of other people's themes
       "Ludaro", // bundles other people's emulator engines and their upstream sources

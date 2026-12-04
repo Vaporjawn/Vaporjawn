@@ -23,7 +23,7 @@ import { openPrivateCache } from "./openPrivateCache.mjs";
  * @param {string} cachePath - JSON file holding `{ [repo]: { pushedAt, counts } }` for public repositories from the last run.
  * @param {string | undefined} privateCachePath - Same, for private repositories; a file outside git. Without it private repositories are recounted every run.
  * @param {{ excludedRepositories?: string[], maxRepositoryKilobytes?: number, fetchImplementation?: typeof fetch, clone?: typeof cloneRepository, count?: typeof countLinesInDirectory }} [overrides] - Injectable pieces, for tests.
- * @returns {Promise<{ languages: { name: string, lines: number, percent: number }[], repositoryCount: number, totalLines: number, cache: Record<string, { pushedAt: string, counts: Record<string, number> }>, privateCache: Record<string, { pushedAt: string, counts: Record<string, number> }> }>} Languages, largest first, and the updated public and private caches.
+ * @returns {Promise<{ languages: { name: string, lines: number, percent: number }[], repositoryCount: number, totalLines: number, repositoryTotals: { public: number, private: number, stars: number, forks: number }, cache: Record<string, { pushedAt: string, counts: Record<string, number> }>, privateCache: Record<string, { pushedAt: string, counts: Record<string, number> }> }>} Languages, largest first, and the updated public and private caches.
  * @throws {Error} When the repository list is unavailable or no code is found.
  */
 export const fetchLineCounts = async (user, token, cachePath, privateCachePath, overrides = {}) => {
@@ -75,5 +75,14 @@ export const fetchLineCounts = async (user, token, cachePath, privateCachePath, 
   const languages = [...totals]
     .map(([name, lines]) => ({ name, lines, percent: (lines / totalLines) * 100 }))
     .sort((a, b) => b.lines - a.lines);
-  return { languages, repositoryCount: wanted.length, totalLines, cache, privateCache };
+  // Totals over every repository the token can see that is not a fork, before the size and
+  // exclusion filters above, so the profile numbers count private work too (counts only, no names).
+  const owned = repos.filter((repo) => !repo.fork);
+  const repositoryTotals = {
+    public: owned.filter((repo) => !repo.private).length,
+    private: owned.filter((repo) => repo.private).length,
+    stars: owned.reduce((sum, repo) => sum + (Number(repo.stargazers_count) || 0), 0),
+    forks: owned.reduce((sum, repo) => sum + (Number(repo.forks_count) || 0), 0),
+  };
+  return { languages, repositoryCount: wanted.length, totalLines, repositoryTotals, cache, privateCache };
 };
