@@ -150,7 +150,7 @@ export const updateReadme = async (options) => {
           totalLines,
           repositoryCount,
           repositories: { ...repositoryTotals, total: repositoryTotals.public + repositoryTotals.private },
-          languages: languages.map(({ name, lines, percent }) => ({ name, lines, percent: Math.round(percent * 100) / 100 })),
+          languages: languages.map(({ name, lines, percent }) => ({ name, lines, percent: Math.round(percent * 100) / 100, color: colors.get(name.toLowerCase()) ?? null })),
         };
         await writeSvg(options.linesJsonPath, `${JSON.stringify(summary, null, 1)}\n`);
       }
