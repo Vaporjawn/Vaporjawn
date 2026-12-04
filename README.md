@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=ac8d80a9" alt="Top artists over the last 30 days: Future, 163 plays; Men I Trust, 142 plays; Luxury Elite, 105 plays; TVVIN_PINEZ_M4LL, 93 plays; driftive dreams, 90 plays; sleepdealer, 88 plays; Drake, 83 plays; Playboi Carti, 76 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=7d2022f5" alt="Top artists over the last 30 days: Future, 163 plays; Men I Trust, 142 plays; Luxury Elite, 105 plays; TVVIN_PINEZ_M4LL, 93 plays; driftive dreams, 90 plays; sleepdealer, 88 plays; Drake, 83 plays; Playboi Carti, 76 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
