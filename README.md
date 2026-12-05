@@ -40,7 +40,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <div align="center">
 
 <!-- STARS:START -->
-[![Stars received: 34](https://img.shields.io/badge/Stars%20Received-34-black?style=for-the-badge)](https://github.com/Vaporjawn?tab=repositories&sort=stargazers)
+[![Stars received: 35](https://img.shields.io/badge/Stars%20Received-35-black?style=for-the-badge)](https://github.com/Vaporjawn?tab=repositories&sort=stargazers)
 <!-- STARS:END -->
 
 <!-- GITHUB_CARDS:START -->
@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=fea48629" alt="Victor Williams&#39;s GitHub stats: 34 stars, 17,176 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=e5307a3a" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,177 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=c9b2aee6" alt="GitHub contribution streak: 28,933 total contributions, 473 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=3206f127" alt="GitHub contribution streak: 28,934 total contributions, 473 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
