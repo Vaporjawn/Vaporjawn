@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05T04:19:57.704Z",
+ "updatedAt": "2026-12-05T05:20:47.928Z",
  "includesPrivate": true,
- "totalLines": 6067689,
+ "totalLines": 6703022,
  "repositoryCount": 194,
  "repositories": {
   "public": 114,
@@ -14,97 +14,97 @@
   {
    "name": "TypeScript",
    "lines": 2970411,
-   "percent": 48.95,
+   "percent": 44.31,
    "color": "#3178c6"
   },
   {
    "name": "Rust",
-   "lines": 1170634,
-   "percent": 19.29,
+   "lines": 1170758,
+   "percent": 17.47,
    "color": "#dea584"
+  },
+  {
+   "name": "C",
+   "lines": 675884,
+   "percent": 10.08,
+   "color": "#555555"
   },
   {
    "name": "Swift",
    "lines": 655318,
-   "percent": 10.8,
+   "percent": 9.78,
    "color": "#F05138"
   },
   {
    "name": "JavaScript",
    "lines": 484596,
-   "percent": 7.99,
+   "percent": 7.23,
    "color": "#f1e05a"
   },
   {
    "name": "HTML",
    "lines": 185641,
-   "percent": 3.06,
+   "percent": 2.77,
    "color": "#e34c26"
   },
   {
    "name": "CSS",
    "lines": 165894,
-   "percent": 2.73,
+   "percent": 2.47,
    "color": "#663399"
   },
   {
    "name": "Python",
    "lines": 163940,
-   "percent": 2.7,
+   "percent": 2.45,
    "color": "#3572A5"
   },
   {
-   "name": "C",
-   "lines": 70470,
-   "percent": 1.16,
-   "color": "#555555"
+   "name": "C++",
+   "lines": 71155,
+   "percent": 1.06,
+   "color": "#f34b7d"
   },
   {
    "name": "Dart",
    "lines": 66716,
-   "percent": 1.1,
+   "percent": 1,
    "color": "#00B4AB"
-  },
-  {
-   "name": "C++",
-   "lines": 41493,
-   "percent": 0.68,
-   "color": "#f34b7d"
   },
   {
    "name": "SQL",
    "lines": 27303,
-   "percent": 0.45,
+   "percent": 0.41,
    "color": "#e38c00"
   },
   {
    "name": "Java",
    "lines": 17786,
-   "percent": 0.29,
+   "percent": 0.27,
    "color": "#b07219"
   },
   {
    "name": "Bash",
-   "lines": 12512,
-   "percent": 0.21,
+   "lines": 12551,
+   "percent": 0.19,
    "color": null
   },
   {
    "name": "SCSS",
    "lines": 11774,
-   "percent": 0.19,
+   "percent": 0.18,
    "color": "#c6538c"
   },
   {
    "name": "Kotlin",
    "lines": 4885,
-   "percent": 0.08,
+   "percent": 0.07,
    "color": "#A97BFF"
   },
   {
    "name": "PowerShell",
-   "lines": 4676,
-   "percent": 0.08,
+   "lines": 4770,
+   "percent": 0.07,
    "color": "#012456"
   },
   {
@@ -116,13 +116,13 @@
   {
    "name": "C#",
    "lines": 2875,
-   "percent": 0.05,
+   "percent": 0.04,
    "color": "#178600"
   },
   {
    "name": "Objective-C",
    "lines": 2864,
-   "percent": 0.05,
+   "percent": 0.04,
    "color": "#438eff"
   },
   {
