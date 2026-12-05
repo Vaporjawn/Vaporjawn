@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05T21:43:59.361Z",
+ "updatedAt": "2026-12-05T22:44:37.218Z",
  "includesPrivate": true,
- "totalLines": 7178441,
+ "totalLines": 7179701,
  "repositoryCount": 194,
  "repositories": {
   "public": 114,
@@ -13,8 +13,8 @@
  "languages": [
   {
    "name": "TypeScript",
-   "lines": 2971016,
-   "percent": 41.39,
+   "lines": 2972276,
+   "percent": 41.4,
    "color": "#3178c6"
   },
   {
@@ -26,7 +26,7 @@
   {
    "name": "C",
    "lines": 1120986,
-   "percent": 15.62,
+   "percent": 15.61,
    "color": "#555555"
   },
   {
