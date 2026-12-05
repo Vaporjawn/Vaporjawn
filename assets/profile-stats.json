@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-05T18:42:44.443Z",
+ "updatedAt": "2026-12-05T19:43:09.141Z",
  "includesPrivate": true,
- "totalLines": 6703022,
+ "totalLines": 7177535,
  "repositoryCount": 194,
  "repositories": {
   "public": 114,
@@ -14,85 +14,85 @@
   {
    "name": "TypeScript",
    "lines": 2970411,
-   "percent": 44.31,
+   "percent": 41.38,
    "color": "#3178c6"
   },
   {
    "name": "Rust",
-   "lines": 1170758,
-   "percent": 17.47,
+   "lines": 1170746,
+   "percent": 16.31,
    "color": "#dea584"
   },
   {
    "name": "C",
-   "lines": 675884,
-   "percent": 10.08,
+   "lines": 1120986,
+   "percent": 15.62,
    "color": "#555555"
   },
   {
    "name": "Swift",
    "lines": 655318,
-   "percent": 9.78,
+   "percent": 9.13,
    "color": "#F05138"
   },
   {
    "name": "JavaScript",
    "lines": 484596,
-   "percent": 7.23,
+   "percent": 6.75,
    "color": "#f1e05a"
   },
   {
    "name": "HTML",
    "lines": 185641,
-   "percent": 2.77,
+   "percent": 2.59,
    "color": "#e34c26"
   },
   {
    "name": "CSS",
-   "lines": 165894,
-   "percent": 2.47,
+   "lines": 165901,
+   "percent": 2.31,
    "color": "#663399"
   },
   {
    "name": "Python",
    "lines": 163940,
-   "percent": 2.45,
+   "percent": 2.28,
    "color": "#3572A5"
   },
   {
    "name": "C++",
-   "lines": 71155,
-   "percent": 1.06,
+   "lines": 100437,
+   "percent": 1.4,
    "color": "#f34b7d"
   },
   {
    "name": "Dart",
    "lines": 66716,
-   "percent": 1,
+   "percent": 0.93,
    "color": "#00B4AB"
   },
   {
    "name": "SQL",
    "lines": 27303,
-   "percent": 0.41,
+   "percent": 0.38,
    "color": "#e38c00"
   },
   {
    "name": "Java",
    "lines": 17786,
-   "percent": 0.27,
+   "percent": 0.25,
    "color": "#b07219"
   },
   {
    "name": "Bash",
-   "lines": 12551,
-   "percent": 0.19,
+   "lines": 12685,
+   "percent": 0.18,
    "color": null
   },
   {
    "name": "SCSS",
    "lines": 11774,
-   "percent": 0.18,
+   "percent": 0.16,
    "color": "#c6538c"
   },
   {
@@ -110,7 +110,7 @@
   {
    "name": "Vue.js",
    "lines": 3697,
-   "percent": 0.06,
+   "percent": 0.05,
    "color": null
   },
   {
