@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=72ea21c1" alt="Victor Williams&#39;s GitHub stats: 34 stars, 17,174 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=fea48629" alt="Victor Williams&#39;s GitHub stats: 34 stars, 17,176 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=28b11f1d" alt="GitHub contribution streak: 28,931 total contributions, 473 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=c9b2aee6" alt="GitHub contribution streak: 28,933 total contributions, 473 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,14 +63,14 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=6cbeef38" alt="Top artists over the last 30 days: Men I Trust, 143 plays; Future, 123 plays; Luxury Elite, 105 plays; TVVIN_PINEZ_M4LL, 93 plays; saib., 91 plays; driftive dreams, 90 plays; sleepdealer, 89 plays; Drake, 83 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=b2473b51" alt="Top artists over the last 30 days: Men I Trust, 143 plays; Luxury Elite, 105 plays; Future, 103 plays; TVVIN_PINEZ_M4LL, 93 plays; saib., 91 plays; driftive dreams, 90 plays; sleepdealer, 89 plays; Drake, 83 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
 1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 143 plays
-2. [**Future**](https://www.last.fm/music/Future): 123 plays
-3. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 105 plays
+2. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 105 plays
+3. [**Future**](https://www.last.fm/music/Future): 103 plays
 4. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 93 plays
 5. [**saib.**](https://www.last.fm/music/saib.): 91 plays
 6. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 90 plays
