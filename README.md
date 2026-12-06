@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=473befc8" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,210 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=cb36074b" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,212 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=cb5e28a4" alt="GitHub contribution streak: 28,973 total contributions, 474 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=63000e17" alt="GitHub contribution streak: 28,975 total contributions, 474 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
