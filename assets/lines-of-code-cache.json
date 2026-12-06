@@ -671,12 +671,12 @@
   }
  },
  "snapple-facts": {
-  "pushedAt": "2026-11-26T08:45:24Z",
+  "pushedAt": "2026-12-06T22:30:37Z",
   "counts": {
-   "JavaScript": 5993,
+   "JavaScript": 647,
    "HTML": 353,
    "CSS": 783,
-   "TypeScript": 5444
+   "TypeScript": 5678
   }
  },
  "SNEK": {
@@ -818,7 +818,7 @@
   }
  },
  "Vaporjawn": {
-  "pushedAt": "2026-12-06T20:54:28Z",
+  "pushedAt": "2026-12-06T21:54:42Z",
   "counts": {
    "HTML": 209,
    "JavaScript": 2891,
