@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=55f31978" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,231 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=2addc24f" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,235 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=c78c5489" alt="GitHub contribution streak: 28,994 total contributions, 474 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=ac86b0a9" alt="GitHub contribution streak: 28,998 total contributions, 474 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,13 +63,13 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=5422901d" alt="Top artists over the last 30 days: Men I Trust, 146 plays; Future, 123 plays; Luxury Elite, 106 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 91 plays; driftive dreams, 90 plays; sleepdealer, 89 plays; Drake, 84 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=964f2f43" alt="Top artists over the last 30 days: Men I Trust, 146 plays; Future, 130 plays; Luxury Elite, 106 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 91 plays; driftive dreams, 90 plays; sleepdealer, 89 plays; Drake, 84 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
 1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 146 plays
-2. [**Future**](https://www.last.fm/music/Future): 123 plays
+2. [**Future**](https://www.last.fm/music/Future): 130 plays
 3. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 106 plays
 4. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
 5. [**saib.**](https://www.last.fm/music/saib.): 91 plays
@@ -103,11 +103,11 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 ### 🛠️ Recently active repositories
 
 <!-- RECENT_REPOS:START -->
+- [**better-discord-themes**](https://github.com/Vaporjawn/better-discord-themes): A curated collection of BetterDiscord themes with attribution and licenses for each [![Updated Dec 6, 2026](https://img.shields.io/badge/Dec_6%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/better-discord-themes/commits) <sub>CSS</sub>
 - [**Vaporjawn.github.io**](https://github.com/Vaporjawn/Vaporjawn.github.io): my personal website [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Vaporjawn.github.io/commits) <sub>TypeScript</sub>
 - [**Conways-Lyfe**](https://github.com/Vaporjawn/Conways-Lyfe): Conway's Game of Life remade in Ruby [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Conways-Lyfe/commits) <sub>Gherkin</sub>
 - [**.github**](https://github.com/Vaporjawn/.github): Config files for my GitHub profile. https://github.com/Vaporjawn [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/.github/commits)
 - [**Command-Center**](https://github.com/Vaporjawn/Command-Center) [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Command-Center/commits)
-- [**Crescendia-releases**](https://github.com/Vaporjawn/Crescendia-releases): Installers for Crescendia [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Crescendia-releases/commits)
 <!-- RECENT_REPOS:END -->
 
 </td>
