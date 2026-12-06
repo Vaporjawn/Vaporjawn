@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=8b0ec3a8" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,263 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=3a55e212" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,285 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=afeb0010" alt="GitHub contribution streak: 29,026 total contributions, 474 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=c8818303" alt="GitHub contribution streak: 29,048 total contributions, 474 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -103,7 +103,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 ### 🛠️ Recently active repositories
 
 <!-- RECENT_REPOS:START -->
-- [**snapple-facts**](https://github.com/Vaporjawn/snapple-facts): snapple-facts [![Updated Dec 6, 2026](https://img.shields.io/badge/Dec_6%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/snapple-facts/commits) <sub>JavaScript</sub>
+- [**snapple-facts**](https://github.com/Vaporjawn/snapple-facts): snapple-facts [![Updated Dec 6, 2026](https://img.shields.io/badge/Dec_6%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/snapple-facts/commits) <sub>TypeScript</sub>
 - [**better-discord-themes**](https://github.com/Vaporjawn/better-discord-themes): A curated collection of BetterDiscord themes with attribution and licenses for each [![Updated Dec 6, 2026](https://img.shields.io/badge/Dec_6%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/better-discord-themes/commits) <sub>CSS</sub>
 - [**Vaporjawn.github.io**](https://github.com/Vaporjawn/Vaporjawn.github.io): my personal website [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Vaporjawn.github.io/commits) <sub>TypeScript</sub>
 - [**Conways-Lyfe**](https://github.com/Vaporjawn/Conways-Lyfe): Conway's Game of Life remade in Ruby [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Conways-Lyfe/commits) <sub>Gherkin</sub>
@@ -133,7 +133,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=3f9269e0" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
-<img src="./assets/lines-of-code-languages.svg?v=f1dd8cb2" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
+<img src="./assets/lines-of-code-languages.svg?v=b11b8801" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
 <img src="https://github-trophies.vercel.app/?username=Vaporjawn" alt="GitHub trophies for Vaporjawn">
 
