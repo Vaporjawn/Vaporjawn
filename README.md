@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=80f28a31" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,307 contributions in the last year, 171 pull requests, 96 issues, 130 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=c1650c22" alt="Victor Williams&#39;s GitHub stats: 35 stars, 17,331 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=5a607de3" alt="GitHub contribution streak: 29,071 total contributions, 474 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=038ac208" alt="GitHub contribution streak: 29,095 total contributions, 474 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -103,11 +103,11 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 ### 🛠️ Recently active repositories
 
 <!-- RECENT_REPOS:START -->
+- [**homebrew-tap**](https://github.com/Vaporjawn/homebrew-tap): Homebrew tap for Vaporjawn's tools [![Updated Dec 7, 2026](https://img.shields.io/badge/Dec_7%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/homebrew-tap/commits) <sub>Ruby</sub>
+- [**heat**](https://github.com/Vaporjawn/heat): Why is my Mac hot? One command shows thermal pressure, fans and the process tree behind the heat, and can throttle the culprits. [![Updated Dec 7, 2026](https://img.shields.io/badge/Dec_7%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/heat/commits) <sub>Rust</sub>
 - [**snapple-facts**](https://github.com/Vaporjawn/snapple-facts): snapple-facts [![Updated Dec 6, 2026](https://img.shields.io/badge/Dec_6%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/snapple-facts/commits) <sub>TypeScript</sub>
 - [**better-discord-themes**](https://github.com/Vaporjawn/better-discord-themes): A curated collection of BetterDiscord themes with attribution and licenses for each [![Updated Dec 6, 2026](https://img.shields.io/badge/Dec_6%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/better-discord-themes/commits) <sub>CSS</sub>
 - [**Vaporjawn.github.io**](https://github.com/Vaporjawn/Vaporjawn.github.io): my personal website [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Vaporjawn.github.io/commits) <sub>TypeScript</sub>
-- [**Conways-Lyfe**](https://github.com/Vaporjawn/Conways-Lyfe): Conway's Game of Life remade in Ruby [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/Conways-Lyfe/commits) <sub>Gherkin</sub>
-- [**.github**](https://github.com/Vaporjawn/.github): Config files for my GitHub profile. https://github.com/Vaporjawn [![Updated Dec 4, 2026](https://img.shields.io/badge/Dec_4%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/.github/commits)
 <!-- RECENT_REPOS:END -->
 
 </td>
@@ -133,7 +133,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=3f9269e0" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
-<img src="./assets/lines-of-code-languages.svg?v=7a1b6a4c" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
+<img src="./assets/lines-of-code-languages.svg?v=48bbb3ac" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
 <img src="https://github-trophies.vercel.app/?username=Vaporjawn" alt="GitHub trophies for Vaporjawn">
 

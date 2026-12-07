@@ -1,44 +1,44 @@
 {
- "updatedAt": "2026-12-07T00:58:26.747Z",
+ "updatedAt": "2026-12-07T02:58:07.317Z",
  "includesPrivate": true,
- "totalLines": 7191922,
- "repositoryCount": 195,
+ "totalLines": 7200945,
+ "repositoryCount": 197,
  "repositories": {
-  "public": 114,
+  "public": 116,
   "private": 88,
   "stars": 37,
   "forks": 20,
-  "total": 202
+  "total": 204
  },
  "languages": [
   {
    "name": "TypeScript",
    "lines": 2976299,
-   "percent": 41.38,
+   "percent": 41.33,
    "color": "#3178c6"
   },
   {
    "name": "Rust",
-   "lines": 1177570,
-   "percent": 16.37,
+   "lines": 1180816,
+   "percent": 16.4,
    "color": "#dea584"
   },
   {
    "name": "C",
    "lines": 1120986,
-   "percent": 15.59,
+   "percent": 15.57,
    "color": "#555555"
   },
   {
    "name": "Swift",
-   "lines": 661832,
-   "percent": 9.2,
+   "lines": 663514,
+   "percent": 9.21,
    "color": "#F05138"
   },
   {
    "name": "JavaScript",
-   "lines": 479250,
-   "percent": 6.66,
+   "lines": 482960,
+   "percent": 6.71,
    "color": "#f1e05a"
   },
   {
@@ -50,19 +50,19 @@
   {
    "name": "CSS",
    "lines": 165904,
-   "percent": 2.31,
+   "percent": 2.3,
    "color": "#663399"
   },
   {
    "name": "Python",
-   "lines": 164176,
+   "lines": 164369,
    "percent": 2.28,
    "color": "#3572A5"
   },
   {
    "name": "C++",
    "lines": 100437,
-   "percent": 1.4,
+   "percent": 1.39,
    "color": "#f34b7d"
   },
   {
@@ -85,7 +85,7 @@
   },
   {
    "name": "Bash",
-   "lines": 12737,
+   "lines": 12905,
    "percent": 0.18,
    "color": null
   },
@@ -151,7 +151,7 @@
   },
   {
    "name": "Ruby",
-   "lines": 24,
+   "lines": 48,
    "percent": 0,
    "color": "#701516"
   }
