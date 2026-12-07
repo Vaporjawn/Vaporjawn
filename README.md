@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=4e0e9828" alt="Victor Williams&#39;s GitHub stats: 35 stars, 18,134 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=6177912c" alt="Victor Williams&#39;s GitHub stats: 35 stars, 18,135 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=45b856c0" alt="GitHub contribution streak: 29,898 total contributions, 475 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=691a5015" alt="GitHub contribution streak: 29,899 total contributions, 475 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=0a142d57" alt="Top artists over the last 30 days: Men I Trust, 146 plays; Future, 112 plays; Luxury Elite, 106 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 91 plays; driftive dreams, 90 plays; sleepdealer, 89 plays; Drake, 84 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=e3babb94" alt="Top artists over the last 30 days: Men I Trust, 146 plays; Future, 112 plays; Luxury Elite, 106 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 91 plays; driftive dreams, 90 plays; sleepdealer, 89 plays; Drake, 77 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
@@ -75,7 +75,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 5. [**saib.**](https://www.last.fm/music/saib.): 91 plays
 6. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 90 plays
 7. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 89 plays
-8. [**Drake**](https://www.last.fm/music/Drake): 84 plays
+8. [**Drake**](https://www.last.fm/music/Drake): 77 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
