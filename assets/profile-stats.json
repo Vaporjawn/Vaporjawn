@@ -1,68 +1,68 @@
 {
- "updatedAt": "2026-12-08T16:49:07.228Z",
+ "updatedAt": "2026-12-08T17:49:50.217Z",
  "includesPrivate": true,
- "totalLines": 9088711,
- "repositoryCount": 197,
+ "totalLines": 9193305,
+ "repositoryCount": 198,
  "repositories": {
   "public": 116,
-  "private": 88,
+  "private": 89,
   "stars": 37,
   "forks": 20,
-  "total": 204
+  "total": 205
  },
  "languages": [
   {
    "name": "TypeScript",
-   "lines": 2976825,
-   "percent": 32.75,
+   "lines": 2976840,
+   "percent": 32.38,
    "color": "#3178c6"
   },
   {
    "name": "Rust",
-   "lines": 2962459,
-   "percent": 32.59,
+   "lines": 2964276,
+   "percent": 32.24,
    "color": "#dea584"
   },
   {
    "name": "C",
-   "lines": 1124846,
-   "percent": 12.38,
+   "lines": 1124855,
+   "percent": 12.24,
    "color": "#555555"
   },
   {
    "name": "Swift",
-   "lines": 668441,
-   "percent": 7.35,
+   "lines": 767893,
+   "percent": 8.35,
    "color": "#F05138"
   },
   {
    "name": "JavaScript",
-   "lines": 485018,
-   "percent": 5.34,
+   "lines": 485031,
+   "percent": 5.28,
    "color": "#f1e05a"
   },
   {
    "name": "Python",
-   "lines": 257420,
+   "lines": 260164,
    "percent": 2.83,
    "color": "#3572A5"
   },
   {
    "name": "HTML",
-   "lines": 185909,
-   "percent": 2.05,
+   "lines": 185925,
+   "percent": 2.02,
    "color": "#e34c26"
   },
   {
    "name": "CSS",
-   "lines": 166008,
-   "percent": 1.83,
+   "lines": 166017,
+   "percent": 1.81,
    "color": "#663399"
   },
   {
    "name": "C++",
    "lines": 100437,
-   "percent": 1.11,
+   "percent": 1.09,
    "color": "#f34b7d"
   },
   {
@@ -73,19 +73,19 @@
   },
   {
    "name": "SQL",
-   "lines": 27519,
+   "lines": 27527,
    "percent": 0.3,
    "color": "#e38c00"
   },
   {
    "name": "Java",
    "lines": 17786,
-   "percent": 0.2,
+   "percent": 0.19,
    "color": "#b07219"
   },
   {
    "name": "Bash",
-   "lines": 14234,
+   "lines": 14722,
    "percent": 0.16,
    "color": null
   },
@@ -103,7 +103,7 @@
   },
   {
    "name": "PowerShell",
-   "lines": 4770,
+   "lines": 4781,
    "percent": 0.05,
    "color": "#012456"
   },
@@ -139,7 +139,7 @@
   },
   {
    "name": "Go",
-   "lines": 153,
+   "lines": 165,
    "percent": 0,
    "color": "#00ADD8"
   },
