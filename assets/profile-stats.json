@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-08T01:38:26.673Z",
+ "updatedAt": "2026-12-08T02:39:06.757Z",
  "includesPrivate": true,
- "totalLines": 9078889,
+ "totalLines": 9078395,
  "repositoryCount": 197,
  "repositories": {
   "public": 116,
@@ -19,7 +19,7 @@
   },
   {
    "name": "Rust",
-   "lines": 2958134,
+   "lines": 2957466,
    "percent": 32.58,
    "color": "#dea584"
   },
@@ -43,7 +43,7 @@
   },
   {
    "name": "Python",
-   "lines": 252120,
+   "lines": 252240,
    "percent": 2.78,
    "color": "#3572A5"
   },
@@ -85,8 +85,8 @@
   },
   {
    "name": "Bash",
-   "lines": 14037,
-   "percent": 0.15,
+   "lines": 14091,
+   "percent": 0.16,
    "color": null
   },
   {
