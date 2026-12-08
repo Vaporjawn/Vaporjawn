@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-08T07:43:51.870Z",
+ "updatedAt": "2026-12-08T08:44:42.140Z",
  "includesPrivate": true,
- "totalLines": 9083731,
+ "totalLines": 9084597,
  "repositoryCount": 197,
  "repositories": {
   "public": 116,
@@ -20,7 +20,7 @@
   {
    "name": "Rust",
    "lines": 2961784,
-   "percent": 32.61,
+   "percent": 32.6,
    "color": "#dea584"
   },
   {
@@ -43,8 +43,8 @@
   },
   {
    "name": "Python",
-   "lines": 253162,
-   "percent": 2.79,
+   "lines": 254028,
+   "percent": 2.8,
    "color": "#3572A5"
   },
   {
