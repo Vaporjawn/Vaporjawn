@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-09T20:21:08.715Z",
+ "updatedAt": "2026-12-09T21:22:52.285Z",
  "includesPrivate": true,
- "totalLines": 12061087,
+ "totalLines": 12061882,
  "repositoryCount": 201,
  "repositories": {
   "public": 116,
@@ -20,18 +20,18 @@
   {
    "name": "TypeScript",
    "lines": 3000267,
-   "percent": 24.88,
+   "percent": 24.87,
    "color": "#3178c6"
   },
   {
    "name": "Rust",
    "lines": 2980939,
-   "percent": 24.72,
+   "percent": 24.71,
    "color": "#dea584"
   },
   {
    "name": "Swift",
-   "lines": 677657,
+   "lines": 678425,
    "percent": 5.62,
    "color": "#F05138"
   },
@@ -43,7 +43,7 @@
   },
   {
    "name": "Python",
-   "lines": 272545,
+   "lines": 272570,
    "percent": 2.26,
    "color": "#3572A5"
   },
@@ -85,7 +85,7 @@
   },
   {
    "name": "Bash",
-   "lines": 16272,
+   "lines": 16274,
    "percent": 0.13,
    "color": null
   },
