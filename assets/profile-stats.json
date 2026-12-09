@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-09T19:19:28.210Z",
+ "updatedAt": "2026-12-09T20:21:08.715Z",
  "includesPrivate": true,
- "totalLines": 12059633,
+ "totalLines": 12061087,
  "repositoryCount": 201,
  "repositories": {
   "public": 116,
@@ -14,12 +14,12 @@
   {
    "name": "C",
    "lines": 3878043,
-   "percent": 32.16,
+   "percent": 32.15,
    "color": "#555555"
   },
   {
    "name": "TypeScript",
-   "lines": 3000256,
+   "lines": 3000267,
    "percent": 24.88,
    "color": "#3178c6"
   },
@@ -31,19 +31,19 @@
   },
   {
    "name": "Swift",
-   "lines": 676385,
-   "percent": 5.61,
+   "lines": 677657,
+   "percent": 5.62,
    "color": "#F05138"
   },
   {
    "name": "JavaScript",
-   "lines": 486517,
+   "lines": 486612,
    "percent": 4.03,
    "color": "#f1e05a"
   },
   {
    "name": "Python",
-   "lines": 272541,
+   "lines": 272545,
    "percent": 2.26,
    "color": "#3572A5"
   },
@@ -85,7 +85,7 @@
   },
   {
    "name": "Bash",
-   "lines": 16200,
+   "lines": 16272,
    "percent": 0.13,
    "color": null
   },
