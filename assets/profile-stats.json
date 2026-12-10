@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-10T19:17:32.669Z",
+ "updatedAt": "2026-12-10T20:18:36.606Z",
  "includesPrivate": true,
- "totalLines": 12228897,
+ "totalLines": 12229088,
  "repositoryCount": 201,
  "repositories": {
   "public": 116,
@@ -19,14 +19,14 @@
   },
   {
    "name": "Rust",
-   "lines": 3147194,
+   "lines": 3147385,
    "percent": 25.74,
    "color": "#dea584"
   },
   {
    "name": "TypeScript",
    "lines": 3000379,
-   "percent": 24.54,
+   "percent": 24.53,
    "color": "#3178c6"
   },
   {
