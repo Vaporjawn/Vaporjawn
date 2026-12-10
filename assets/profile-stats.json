@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-10T02:39:52.884Z",
+ "updatedAt": "2026-12-10T03:51:33.740Z",
  "includesPrivate": true,
- "totalLines": 12116521,
+ "totalLines": 12176283,
  "repositoryCount": 201,
  "repositories": {
   "public": 116,
@@ -13,56 +13,56 @@
  "languages": [
   {
    "name": "C",
-   "lines": 3878043,
-   "percent": 32.01,
+   "lines": 3878047,
+   "percent": 31.85,
    "color": "#555555"
   },
   {
    "name": "Rust",
-   "lines": 3041296,
-   "percent": 25.1,
+   "lines": 3094938,
+   "percent": 25.42,
    "color": "#dea584"
   },
   {
    "name": "TypeScript",
    "lines": 3000379,
-   "percent": 24.76,
+   "percent": 24.64,
    "color": "#3178c6"
   },
   {
    "name": "Swift",
-   "lines": 671793,
-   "percent": 5.54,
+   "lines": 672533,
+   "percent": 5.52,
    "color": "#F05138"
   },
   {
    "name": "JavaScript",
-   "lines": 488229,
-   "percent": 4.03,
+   "lines": 491407,
+   "percent": 4.04,
    "color": "#f1e05a"
   },
   {
    "name": "Python",
-   "lines": 271584,
-   "percent": 2.24,
+   "lines": 273398,
+   "percent": 2.25,
    "color": "#3572A5"
   },
   {
    "name": "C++",
    "lines": 249529,
-   "percent": 2.06,
+   "percent": 2.05,
    "color": "#f34b7d"
   },
   {
    "name": "HTML",
-   "lines": 185898,
+   "lines": 185899,
    "percent": 1.53,
    "color": "#e34c26"
   },
   {
    "name": "CSS",
    "lines": 166008,
-   "percent": 1.37,
+   "percent": 1.36,
    "color": "#663399"
   },
   {
@@ -73,19 +73,19 @@
   },
   {
    "name": "SQL",
-   "lines": 27585,
+   "lines": 27604,
    "percent": 0.23,
    "color": "#e38c00"
   },
   {
    "name": "Java",
-   "lines": 17786,
+   "lines": 18031,
    "percent": 0.15,
    "color": "#b07219"
   },
   {
    "name": "Bash",
-   "lines": 16392,
+   "lines": 16470,
    "percent": 0.14,
    "color": null
   },
@@ -114,16 +114,16 @@
    "color": null
   },
   {
+   "name": "Objective-C",
+   "lines": 2905,
+   "percent": 0.02,
+   "color": "#438eff"
+  },
+  {
    "name": "C#",
    "lines": 2875,
    "percent": 0.02,
    "color": "#178600"
-  },
-  {
-   "name": "Objective-C",
-   "lines": 2864,
-   "percent": 0.02,
-   "color": "#438eff"
   },
   {
    "name": "PHP",
