@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-11T19:51:57.384Z",
+ "updatedAt": "2026-12-11T20:54:17.227Z",
  "includesPrivate": true,
- "totalLines": 12229441,
+ "totalLines": 12234316,
  "repositoryCount": 201,
  "repositories": {
   "public": 116,
@@ -14,37 +14,37 @@
   {
    "name": "C",
    "lines": 3878047,
-   "percent": 31.71,
+   "percent": 31.7,
    "color": "#555555"
   },
   {
    "name": "Rust",
-   "lines": 3147540,
-   "percent": 25.74,
+   "lines": 3147841,
+   "percent": 25.73,
    "color": "#dea584"
   },
   {
    "name": "TypeScript",
-   "lines": 3000379,
-   "percent": 24.53,
+   "lines": 3002249,
+   "percent": 24.54,
    "color": "#3178c6"
   },
   {
    "name": "Swift",
-   "lines": 672535,
+   "lines": 672701,
    "percent": 5.5,
    "color": "#F05138"
   },
   {
    "name": "JavaScript",
-   "lines": 491892,
+   "lines": 491914,
    "percent": 4.02,
    "color": "#f1e05a"
   },
   {
    "name": "Python",
-   "lines": 273443,
-   "percent": 2.24,
+   "lines": 275349,
+   "percent": 2.25,
    "color": "#3572A5"
   },
   {
@@ -61,7 +61,7 @@
   },
   {
    "name": "CSS",
-   "lines": 166015,
+   "lines": 166517,
    "percent": 1.36,
    "color": "#663399"
   },
@@ -85,7 +85,7 @@
   },
   {
    "name": "Bash",
-   "lines": 16480,
+   "lines": 16484,
    "percent": 0.13,
    "color": null
   },
@@ -96,16 +96,16 @@
    "color": "#c6538c"
   },
   {
+   "name": "PowerShell",
+   "lines": 4968,
+   "percent": 0.04,
+   "color": "#012456"
+  },
+  {
    "name": "Kotlin",
    "lines": 4885,
    "percent": 0.04,
    "color": "#A97BFF"
-  },
-  {
-   "name": "PowerShell",
-   "lines": 4864,
-   "percent": 0.04,
-   "color": "#012456"
   },
   {
    "name": "Vue.js",
