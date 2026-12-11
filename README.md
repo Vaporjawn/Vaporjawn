@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=7e0cc6de" alt="Victor Williams&#39;s GitHub stats: 35 stars, 18,831 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=dddcef85" alt="Victor Williams&#39;s GitHub stats: 35 stars, 18,832 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=faa3da16" alt="GitHub contribution streak: 30,604 total contributions, 479 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=d6bd08fd" alt="GitHub contribution streak: 30,605 total contributions, 479 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -103,11 +103,11 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 ### 🛠️ Recently active repositories
 
 <!-- RECENT_REPOS:START -->
+- [**extension-stale-check**](https://github.com/Vaporjawn/extension-stale-check): Detect a stale Chrome extension: compare the manifest the browser loaded against dist/ on disk, in a Playwright run or in your real Chrome profile. [![Updated Dec 11, 2026](https://img.shields.io/badge/Dec_11%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/extension-stale-check/commits) <sub>TypeScript</sub>
 - [**awesome-esports-apis**](https://github.com/Vaporjawn/awesome-esports-apis): Curated esports and game stats APIs: Riot, Valve, Blizzard, PandaScore, Liquipedia, OpenDota, STRATZ, SDKs, bots and datasets for League of Legends, Dota 2, VALORANT, CS2 and more. [![Updated Dec 11, 2026](https://img.shields.io/badge/Dec_11%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-esports-apis/commits) <sub>JavaScript</sub>
 - [**awesome-genealogy-dev**](https://github.com/Vaporjawn/awesome-genealogy-dev): Awesome list of verified GEDCOM parsers, family tree chart libraries, genealogy APIs \(FamilySearch, WikiTree, Geni, archives\), DNA tools, historical OCR/HTR, gazetteers, schemas and specs for genealogy developers. [![Updated Dec 7, 2026](https://img.shields.io/badge/Dec_7%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-genealogy-dev/commits) <sub>Python</sub>
 - [**homebrew-tap**](https://github.com/Vaporjawn/homebrew-tap): Homebrew tap for Vaporjawn's tools [![Updated Dec 7, 2026](https://img.shields.io/badge/Dec_7%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/homebrew-tap/commits) <sub>Ruby</sub>
 - [**heat**](https://github.com/Vaporjawn/heat): Why is my Mac hot? One command shows thermal pressure, fans and the process tree behind the heat, and can throttle the culprits. [![Updated Dec 7, 2026](https://img.shields.io/badge/Dec_7%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/heat/commits) <sub>Rust</sub>
-- [**snapple-facts**](https://github.com/Vaporjawn/snapple-facts): snapple-facts [![Updated Dec 6, 2026](https://img.shields.io/badge/Dec_6%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/snapple-facts/commits) <sub>TypeScript</sub>
 <!-- RECENT_REPOS:END -->
 
 </td>
