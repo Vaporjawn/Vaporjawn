@@ -53,7 +53,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=74185508" alt="GitHub contribution streak: 30,597 total contributions, 478 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=e4fee154" alt="GitHub contribution streak: 30,598 total contributions, 478 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
