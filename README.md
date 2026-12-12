@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=60d9c0f6" alt="Victor Williams&#39;s GitHub stats: 35 stars, 18,928 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=9f4f2289" alt="Victor Williams&#39;s GitHub stats: 35 stars, 18,932 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=0acd1d22" alt="GitHub contribution streak: 30,702 total contributions, 479 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=675c1555" alt="GitHub contribution streak: 30,706 total contributions, 480 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -81,17 +81,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=7e7cf442" alt="Steam games: Crusader Kings III, 1,567 hours on record; Overwatch®, 1,114 hours on record; Sid Meier&#39;s Civilization VI, 1,072 hours on record; Stellaris, 718 hours on record; Victoria 3, 612 hours on record; Farlight 84, 226 hours on record" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=379e43af" alt="Steam games: Frostpunk, 13 hours on record, 1.2 in the last 2 weeks" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
-1. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,567 hrs on record
-2. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,114 hrs on record
-3. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,072 hrs on record
-4. [**Stellaris**](https://store.steampowered.com/app/281990): 718 hrs on record
-5. [**Victoria 3**](https://store.steampowered.com/app/529340): 612 hrs on record
-6. [**Farlight 84**](https://store.steampowered.com/app/1928420): 226 hrs on record
+1. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.2 hrs in the last 2 weeks
 
 </details>
 <!-- STEAM_GAMES:END -->
@@ -133,7 +128,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=8a5fc053" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
-<img src="./assets/lines-of-code-languages.svg?v=fc9cf273" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
+<img src="./assets/lines-of-code-languages.svg?v=4d10b40c" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
 <img src="https://github-trophies.vercel.app/?username=Vaporjawn" alt="GitHub trophies for Vaporjawn">
 
