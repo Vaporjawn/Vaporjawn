@@ -81,17 +81,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=39573c7f" alt="Steam games: Frostpunk, 13 hours on record, 1.2 in the last 2 weeks; Crusader Kings III, 1,567 hours on record; Overwatch®, 1,114 hours on record; Sid Meier&#39;s Civilization VI, 1,072 hours on record; Stellaris, 718 hours on record; Victoria 3, 612 hours on record" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=379e43af" alt="Steam games: Frostpunk, 13 hours on record, 1.2 in the last 2 weeks" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
 1. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.2 hrs in the last 2 weeks
-2. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,567 hrs on record
-3. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,114 hrs on record
-4. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,072 hrs on record
-5. [**Stellaris**](https://store.steampowered.com/app/281990): 718 hrs on record
-6. [**Victoria 3**](https://store.steampowered.com/app/529340): 612 hrs on record
 
 </details>
 <!-- STEAM_GAMES:END -->
