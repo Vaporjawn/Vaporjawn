@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=fe122d3e" alt="Victor Williams&#39;s GitHub stats: 35 stars, 18,972 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=654ad9ef" alt="Victor Williams&#39;s GitHub stats: 35 stars, 18,973 contributions in the last year, 171 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=99ccf766" alt="GitHub contribution streak: 30,746 total contributions, 480 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=d40dc7a2" alt="GitHub contribution streak: 30,747 total contributions, 480 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=c589a801" alt="Top artists over the last 30 days: Men I Trust, 148 plays; Future, 106 plays; Luxury Elite, 106 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 91 plays; driftive dreams, 90 plays; sleepdealer, 89 plays; Drake, 74 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=5b5ad29f" alt="Top artists over the last 30 days: Men I Trust, 148 plays; Future, 106 plays; Luxury Elite, 106 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 97 plays; sleepdealer, 93 plays; driftive dreams, 90 plays; Drake, 75 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
@@ -72,21 +72,26 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 2. [**Future**](https://www.last.fm/music/Future): 106 plays
 3. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 106 plays
 4. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
-5. [**saib.**](https://www.last.fm/music/saib.): 91 plays
-6. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 90 plays
-7. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 89 plays
-8. [**Drake**](https://www.last.fm/music/Drake): 74 plays
+5. [**saib.**](https://www.last.fm/music/saib.): 97 plays
+6. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 93 plays
+7. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 90 plays
+8. [**Drake**](https://www.last.fm/music/Drake): 75 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=379e43af" alt="Steam games: Frostpunk, 13 hours on record, 1.2 in the last 2 weeks" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=39573c7f" alt="Steam games: Frostpunk, 13 hours on record, 1.2 in the last 2 weeks; Crusader Kings III, 1,567 hours on record; Overwatch®, 1,114 hours on record; Sid Meier&#39;s Civilization VI, 1,072 hours on record; Stellaris, 718 hours on record; Victoria 3, 612 hours on record" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
 1. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.2 hrs in the last 2 weeks
+2. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,567 hrs on record
+3. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,114 hrs on record
+4. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,072 hrs on record
+5. [**Stellaris**](https://store.steampowered.com/app/281990): 718 hrs on record
+6. [**Victoria 3**](https://store.steampowered.com/app/529340): 612 hrs on record
 
 </details>
 <!-- STEAM_GAMES:END -->
