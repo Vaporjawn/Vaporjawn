@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-label="Languages by lines of code across public and private repositories, excluding docs and data files" font-family="'SF Mono', 'Menlo', 'Consolas', 'DejaVu Sans Mono', monospace">
   <rect width="800" height="520" fill="#1f2933"/>
   <text x="400" y="34" font-size="19" fill="#4aa3df" text-anchor="middle">Languages by lines of code</text>
-  <text x="400" y="58" font-size="13" fill="#8a97a6" text-anchor="middle">12,277,501 lines across 203 repositories (public and private) · docs and data excluded</text>
+  <text x="400" y="58" font-size="13" fill="#8a97a6" text-anchor="middle">12,281,566 lines across 203 repositories (public and private) · docs and data excluded</text>
   <rect x="30" y="79" width="20" height="20" rx="4" fill="#2e3b49"/>
   <path transform="translate(33 82) scale(0.5833)" d="M16.5921 9.1962s-.354-3.298-3.627-3.39c-3.2741-.09-4.9552 2.474-4.9552 6.14 0 3.6651 1.858 6.5972 5.0451 6.5972 3.184 0 3.5381-3.665 3.5381-3.665l6.1041.365s.36 3.31-2.196 5.836c-2.552 2.5241-5.6901 2.9371-7.8762 2.9201-2.19-.017-5.2261.034-8.1602-2.97-2.938-3.0101-3.436-5.9302-3.436-8.8002 0-2.8701.556-6.6702 4.047-9.5502C7.444.72 9.849 0 12.254 0c10.0422 0 10.7172 9.2602 10.7172 9.2602z" fill="#A8B9CC"/>
   <rect x="58" y="79" width="97" height="22" rx="5" fill="#555555"/>
@@ -66,15 +66,15 @@
   <path transform="translate(33 457) scale(0.5833)" d="M24 24H0V0h24L12 12Z" fill="#7F52FF"/>
   <rect x="58" y="454" width="133" height="22" rx="5" fill="#A97BFF"/>
   <text x="66" y="471" font-size="15" font-weight="600" textLength="117" lengthAdjust="spacingAndGlyphs" fill="#10161d">Kotlin (0.0%)</text>
-  <path d="M 580.00 121.00 A 175 175 0 0 1 740.23 366.37 L 678.88 339.43 A 108 108 0 0 0 580.00 188.00 Z" fill="#555555"><title>C 31.59%</title></path>
-  <path d="M 740.23 366.37 A 175 175 0 0 1 502.85 453.07 L 532.39 392.94 A 108 108 0 0 0 678.88 339.43 Z" fill="#dea584"><title>Rust 25.68%</title></path>
-  <path d="M 502.85 453.07 A 175 175 0 0 1 420.45 224.10 L 481.54 251.63 A 108 108 0 0 0 532.39 392.94 Z" fill="#3178c6"><title>TypeScript 24.47%</title></path>
-  <path d="M 420.45 224.10 A 175 175 0 0 1 455.61 172.90 L 503.24 220.03 A 108 108 0 0 0 481.54 251.63 Z" fill="#F05138"><title>Swift 5.68%</title></path>
-  <path d="M 455.61 172.90 A 175 175 0 0 1 490.28 145.75 L 524.63 203.28 A 108 108 0 0 0 503.24 220.03 Z" fill="#f1e05a"><title>JavaScript 4.02%</title></path>
-  <path d="M 490.28 145.75 A 175 175 0 0 1 513.12 134.28 L 538.73 196.20 A 108 108 0 0 0 524.63 203.28 Z" fill="#3572A5"><title>Python 2.33%</title></path>
-  <path d="M 513.12 134.28 A 175 175 0 0 1 534.26 127.08 L 551.77 191.75 A 108 108 0 0 0 538.73 196.20 Z" fill="#f34b7d"><title>C++ 2.03%</title></path>
-  <path d="M 534.26 127.08 A 175 175 0 0 1 550.51 123.50 L 561.80 189.54 A 108 108 0 0 0 551.77 191.75 Z" fill="#e34c26"><title>HTML 1.51%</title></path>
-  <path d="M 550.51 123.50 A 175 175 0 0 1 565.31 121.62 L 570.93 188.38 A 108 108 0 0 0 561.80 189.54 Z" fill="#663399"><title>CSS 1.36%</title></path>
+  <path d="M 580.00 121.00 A 175 175 0 0 1 740.27 366.27 L 678.91 339.37 A 108 108 0 0 0 580.00 188.00 Z" fill="#555555"><title>C 31.58%</title></path>
+  <path d="M 740.27 366.27 A 175 175 0 0 1 502.83 453.06 L 532.37 392.93 A 108 108 0 0 0 678.91 339.37 Z" fill="#dea584"><title>Rust 25.69%</title></path>
+  <path d="M 502.83 453.06 A 175 175 0 0 1 420.43 224.16 L 481.52 251.66 A 108 108 0 0 0 532.37 392.93 Z" fill="#3178c6"><title>TypeScript 24.46%</title></path>
+  <path d="M 420.43 224.16 A 175 175 0 0 1 455.64 172.87 L 503.26 220.01 A 108 108 0 0 0 481.52 251.66 Z" fill="#F05138"><title>Swift 5.69%</title></path>
+  <path d="M 455.64 172.87 A 175 175 0 0 1 490.30 145.74 L 524.64 203.27 A 108 108 0 0 0 503.26 220.01 Z" fill="#f1e05a"><title>JavaScript 4.01%</title></path>
+  <path d="M 490.30 145.74 A 175 175 0 0 1 513.14 134.28 L 538.74 196.19 A 108 108 0 0 0 524.64 203.27 Z" fill="#3572A5"><title>Python 2.33%</title></path>
+  <path d="M 513.14 134.28 A 175 175 0 0 1 534.27 127.08 L 551.78 191.75 A 108 108 0 0 0 538.74 196.19 Z" fill="#f34b7d"><title>C++ 2.03%</title></path>
+  <path d="M 534.27 127.08 A 175 175 0 0 1 550.52 123.50 L 561.81 189.54 A 108 108 0 0 0 551.78 191.75 Z" fill="#e34c26"><title>HTML 1.51%</title></path>
+  <path d="M 550.52 123.50 A 175 175 0 0 1 565.31 121.62 L 570.93 188.38 A 108 108 0 0 0 561.81 189.54 Z" fill="#663399"><title>CSS 1.36%</title></path>
   <path d="M 565.31 121.62 A 175 175 0 0 1 571.27 121.22 L 574.61 188.13 A 108 108 0 0 0 570.93 188.38 Z" fill="#00B4AB"><title>Dart 0.54%</title></path>
   <path d="M 571.27 121.22 A 175 175 0 0 1 573.74 121.11 L 576.14 188.07 A 108 108 0 0 0 574.61 188.13 Z" fill="#e38c00"><title>SQL 0.22%</title></path>
   <path d="M 573.74 121.11 A 175 175 0 0 1 575.35 121.06 L 577.13 188.04 A 108 108 0 0 0 576.14 188.07 Z" fill="#b07219"><title>Java 0.15%</title></path>
@@ -86,7 +86,7 @@
   <path d="M 579.10 121.00 A 175 175 0 0 1 579.36 121.00 L 579.61 188.00 A 108 108 0 0 0 579.45 188.00 Z" fill="#438eff"><title>Objective-C 0.02%</title></path>
   <path d="M 579.36 121.00 A 175 175 0 0 1 579.62 121.00 L 579.77 188.00 A 108 108 0 0 0 579.61 188.00 Z" fill="#178600"><title>C# 0.02%</title></path>
   <path d="M 579.62 121.00 A 175 175 0 0 1 579.81 121.00 L 579.88 188.00 A 108 108 0 0 0 579.77 188.00 Z" fill="#4F5D95"><title>PHP 0.02%</title></path>
-  <path d="M 579.81 121.00 A 175 175 0 0 1 579.97 121.00 L 579.98 188.00 A 108 108 0 0 0 579.88 188.00 Z" fill="#000080"><title>Lua 0.02%</title></path>
+  <path d="M 579.81 121.00 A 175 175 0 0 1 579.97 121.00 L 579.98 188.00 A 108 108 0 0 0 579.88 188.00 Z" fill="#000080"><title>Lua 0.01%</title></path>
   <path d="M 579.97 121.00 A 175 175 0 0 1 579.99 121.00 L 579.99 188.00 A 108 108 0 0 0 579.98 188.00 Z" fill="#00ADD8"><title>Go 0.00%</title></path>
   <path d="M 579.99 121.00 A 175 175 0 0 1 580.00 121.00 L 580.00 188.00 A 108 108 0 0 0 579.99 188.00 Z" fill="#1d365d"><title>Less 0.00%</title></path>
   <path d="M 580.00 121.00 A 175 175 0 0 1 580.00 121.00 L 580.00 188.00 A 108 108 0 0 0 580.00 188.00 Z" fill="#701516"><title>Ruby 0.00%</title></path>
