@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=ec6ac8f9" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,225 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=1e0636c6" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,229 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=5817a678" alt="GitHub contribution streak: 31,015 total contributions, 482 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=aca34638" alt="GitHub contribution streak: 31,019 total contributions, 483 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,32 +63,35 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=ff42c587" alt="Top artists over the last 30 days: Men I Trust, 148 plays; Future, 109 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 97 plays; sleepdealer, 93 plays; driftive dreams, 90 plays; Luxury Elite, 84 plays; Saturn Genesis, 71 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=279b973b" alt="Top artists over the last 30 days: Men I Trust, 149 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 101 plays; saib., 97 plays; sleepdealer, 93 plays; driftive dreams, 90 plays; Luxury Elite, 84 plays; Saturn Genesis, 72 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
-1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 148 plays
-2. [**Future**](https://www.last.fm/music/Future): 109 plays
-3. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
+1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 149 plays
+2. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
+3. [**Future**](https://www.last.fm/music/Future): 101 plays
 4. [**saib.**](https://www.last.fm/music/saib.): 97 plays
 5. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 93 plays
 6. [**driftive dreams**](https://www.last.fm/music/driftive+dreams): 90 plays
 7. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 84 plays
-8. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 71 plays
+8. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 72 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=6b78c2e4" alt="Steam games: Overwatch®, 1,117 hours on record, 3.7 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=0e4faa11" alt="Steam games: Overwatch®, 1,117 hours on record, 3.6 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks; Call of Duty: Black Ops II - Multiplayer, 9.8 hours on record, 0.0 in the last 2 weeks; Call of Duty: Black Ops II, 4.4 hours on record, 0.0 in the last 2 weeks; Crusader Kings III, 1,567 hours on record" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
-1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,117 hrs on record, 3.7 hrs in the last 2 weeks
+1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,117 hrs on record, 3.6 hrs in the last 2 weeks
 2. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.5 hrs in the last 2 weeks
 3. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,073 hrs on record, 1.3 hrs in the last 2 weeks
+4. [**Call of Duty: Black Ops II - Multiplayer**](https://store.steampowered.com/app/202990): 9.8 hrs on record, 0.0 hrs in the last 2 weeks
+5. [**Call of Duty: Black Ops II**](https://store.steampowered.com/app/202970): 4.4 hrs on record, 0.0 hrs in the last 2 weeks
+6. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,567 hrs on record
 
 </details>
 <!-- STEAM_GAMES:END -->
@@ -128,7 +131,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <div align="center">
 
-<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=c62dd760" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
+<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=1f9cac56" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
 <img src="./assets/lines-of-code-languages.svg?v=d5c5faea" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
