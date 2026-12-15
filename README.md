@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=1e0636c6" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,229 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=ded71e7a" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,241 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=aca34638" alt="GitHub contribution streak: 31,019 total contributions, 483 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=477b21f9" alt="GitHub contribution streak: 31,031 total contributions, 483 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -81,17 +81,14 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=0e4faa11" alt="Steam games: Overwatch®, 1,117 hours on record, 3.6 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks; Call of Duty: Black Ops II - Multiplayer, 9.8 hours on record, 0.0 in the last 2 weeks; Call of Duty: Black Ops II, 4.4 hours on record, 0.0 in the last 2 weeks; Crusader Kings III, 1,567 hours on record" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=6b78c2e4" alt="Steam games: Overwatch®, 1,117 hours on record, 3.7 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
-1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,117 hrs on record, 3.6 hrs in the last 2 weeks
+1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,117 hrs on record, 3.7 hrs in the last 2 weeks
 2. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.5 hrs in the last 2 weeks
 3. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,073 hrs on record, 1.3 hrs in the last 2 weeks
-4. [**Call of Duty: Black Ops II - Multiplayer**](https://store.steampowered.com/app/202990): 9.8 hrs on record, 0.0 hrs in the last 2 weeks
-5. [**Call of Duty: Black Ops II**](https://store.steampowered.com/app/202970): 4.4 hrs on record, 0.0 hrs in the last 2 weeks
-6. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,567 hrs on record
 
 </details>
 <!-- STEAM_GAMES:END -->
@@ -133,7 +130,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=1f9cac56" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
-<img src="./assets/lines-of-code-languages.svg?v=d5c5faea" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
+<img src="./assets/lines-of-code-languages.svg?v=9dbb164f" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
 <img src="https://github-trophies.vercel.app/?username=Vaporjawn" alt="GitHub trophies for Vaporjawn">
 
