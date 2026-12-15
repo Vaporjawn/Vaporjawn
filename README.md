@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=b94b7d1d" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,199 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=348df0a5" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,206 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=eeddcb13" alt="GitHub contribution streak: 30,989 total contributions, 482 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=32591755" alt="GitHub contribution streak: 30,996 total contributions, 482 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -81,12 +81,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=f13c09ad" alt="Steam games: Overwatch®, 1,115 hours on record, 1.6 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=884efb11" alt="Steam games: Overwatch®, 1,116 hours on record, 2.6 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
-1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,115 hrs on record, 1.6 hrs in the last 2 weeks
+1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,116 hrs on record, 2.6 hrs in the last 2 weeks
 2. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.5 hrs in the last 2 weeks
 3. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,073 hrs on record, 1.3 hrs in the last 2 weeks
 
@@ -130,7 +130,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=c62dd760" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
-<img src="./assets/lines-of-code-languages.svg?v=284e43be" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
+<img src="./assets/lines-of-code-languages.svg?v=cf9dbc69" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
 <img src="https://github-trophies.vercel.app/?username=Vaporjawn" alt="GitHub trophies for Vaporjawn">
 
