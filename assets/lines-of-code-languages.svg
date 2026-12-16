@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520" role="img" aria-label="Languages by lines of code across public and private repositories, excluding docs and data files" font-family="'SF Mono', 'Menlo', 'Consolas', 'DejaVu Sans Mono', monospace">
   <rect width="800" height="520" fill="#1f2933"/>
   <text x="400" y="34" font-size="19" fill="#4aa3df" text-anchor="middle">Languages by lines of code</text>
-  <text x="400" y="58" font-size="13" fill="#8a97a6" text-anchor="middle">12,335,827 lines across 208 repositories (public and private) · docs and data excluded</text>
+  <text x="400" y="58" font-size="13" fill="#8a97a6" text-anchor="middle">12,336,030 lines across 208 repositories (public and private) · docs and data excluded</text>
   <rect x="30" y="79" width="20" height="20" rx="4" fill="#2e3b49"/>
   <path transform="translate(33 82) scale(0.5833)" d="M16.5921 9.1962s-.354-3.298-3.627-3.39c-3.2741-.09-4.9552 2.474-4.9552 6.14 0 3.6651 1.858 6.5972 5.0451 6.5972 3.184 0 3.5381-3.665 3.5381-3.665l6.1041.365s.36 3.31-2.196 5.836c-2.552 2.5241-5.6901 2.9371-7.8762 2.9201-2.19-.017-5.2261.034-8.1602-2.97-2.938-3.0101-3.436-5.9302-3.436-8.8002 0-2.8701.556-6.6702 4.047-9.5502C7.444.72 9.849 0 12.254 0c10.0422 0 10.7172 9.2602 10.7172 9.2602z" fill="#A8B9CC"/>
   <rect x="58" y="79" width="97" height="22" rx="5" fill="#555555"/>
@@ -66,10 +66,10 @@
   <path transform="translate(33 457) scale(0.5833)" d="M24 24H0V0h24L12 12Z" fill="#7F52FF"/>
   <rect x="58" y="454" width="133" height="22" rx="5" fill="#A97BFF"/>
   <text x="66" y="471" font-size="15" font-weight="600" textLength="117" lengthAdjust="spacingAndGlyphs" fill="#10161d">Kotlin (0.0%)</text>
-  <path d="M 580.00 121.00 A 175 175 0 0 1 740.88 364.87 L 679.29 338.50 A 108 108 0 0 0 580.00 188.00 Z" fill="#555555"><title>C 31.44%</title></path>
-  <path d="M 740.88 364.87 A 175 175 0 0 1 504.51 453.88 L 533.41 393.44 A 108 108 0 0 0 679.29 338.50 Z" fill="#dea584"><title>Rust 25.66%</title></path>
-  <path d="M 504.51 453.88 A 175 175 0 0 1 419.89 225.35 L 481.19 252.40 A 108 108 0 0 0 533.41 393.44 Z" fill="#3178c6"><title>TypeScript 24.52%</title></path>
-  <path d="M 419.89 225.35 A 175 175 0 0 1 455.67 172.85 L 503.27 220.00 A 108 108 0 0 0 481.19 252.40 Z" fill="#F05138"><title>Swift 5.81%</title></path>
+  <path d="M 580.00 121.00 A 175 175 0 0 1 740.88 364.86 L 679.29 338.50 A 108 108 0 0 0 580.00 188.00 Z" fill="#555555"><title>C 31.44%</title></path>
+  <path d="M 740.88 364.86 A 175 175 0 0 1 504.52 453.89 L 533.42 393.44 A 108 108 0 0 0 679.29 338.50 Z" fill="#dea584"><title>Rust 25.66%</title></path>
+  <path d="M 504.52 453.89 A 175 175 0 0 1 419.89 225.37 L 481.19 252.41 A 108 108 0 0 0 533.42 393.44 Z" fill="#3178c6"><title>TypeScript 24.52%</title></path>
+  <path d="M 419.89 225.37 A 175 175 0 0 1 455.67 172.85 L 503.27 220.00 A 108 108 0 0 0 481.19 252.41 Z" fill="#F05138"><title>Swift 5.81%</title></path>
   <path d="M 455.67 172.85 A 175 175 0 0 1 490.39 145.68 L 524.70 203.23 A 108 108 0 0 0 503.27 220.00 Z" fill="#f1e05a"><title>JavaScript 4.02%</title></path>
   <path d="M 490.39 145.68 A 175 175 0 0 1 513.32 134.20 L 538.85 196.15 A 108 108 0 0 0 524.70 203.23 Z" fill="#3572A5"><title>Python 2.33%</title></path>
   <path d="M 513.32 134.20 A 175 175 0 0 1 534.37 127.05 L 551.84 191.74 A 108 108 0 0 0 538.85 196.15 Z" fill="#f34b7d"><title>C++ 2.02%</title></path>

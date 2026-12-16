@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=2db2421a" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,301 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=6d56d678" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,305 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=8859854d" alt="GitHub contribution streak: 31,091 total contributions, 483 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=2ccbee59" alt="GitHub contribution streak: 31,101 total contributions, 483 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -130,7 +130,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=1f9cac56" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
-<img src="./assets/lines-of-code-languages.svg?v=98a658e0" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
+<img src="./assets/lines-of-code-languages.svg?v=a40b58c7" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
 <img src="https://github-trophies.vercel.app/?username=Vaporjawn" alt="GitHub trophies for Vaporjawn">
 
