@@ -40,7 +40,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <div align="center">
 
 <!-- STARS:START -->
-[![Stars received: 35](https://img.shields.io/badge/Stars%20Received-35-black?style=for-the-badge)](https://github.com/Vaporjawn?tab=repositories&sort=stargazers)
+[![Stars received: 36](https://img.shields.io/badge/Stars%20Received-36-black?style=for-the-badge)](https://github.com/Vaporjawn?tab=repositories&sort=stargazers)
 <!-- STARS:END -->
 
 <!-- GITHUB_CARDS:START -->
@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=6fb37f17" alt="Victor Williams&#39;s GitHub stats: 35 stars, 19,394 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=7e588df3" alt="Victor Williams&#39;s GitHub stats: 36 stars, 19,465 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=e7d3e60c" alt="GitHub contribution streak: 31,190 total contributions, 484 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=0bb5048a" alt="GitHub contribution streak: 31,264 total contributions, 485 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,12 +63,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=142e852d" alt="Top artists over the last 30 days: Men I Trust, 149 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 100 plays; saib., 97 plays; driftive dreams, 90 plays; sleepdealer, 90 plays; Luxury Elite, 84 plays; Saturn Genesis, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=b290b5ed" alt="Top artists over the last 30 days: Men I Trust, 146 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 100 plays; saib., 97 plays; driftive dreams, 90 plays; sleepdealer, 90 plays; Luxury Elite, 84 plays; Saturn Genesis, 70 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
-1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 149 plays
+1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 146 plays
 2. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
 3. [**Future**](https://www.last.fm/music/Future): 100 plays
 4. [**saib.**](https://www.last.fm/music/saib.): 97 plays
@@ -81,12 +81,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=0e4faa11" alt="Steam games: Overwatch®, 1,117 hours on record, 3.6 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks; Call of Duty: Black Ops II - Multiplayer, 9.8 hours on record, 0.0 in the last 2 weeks; Call of Duty: Black Ops II, 4.4 hours on record, 0.0 in the last 2 weeks; Crusader Kings III, 1,567 hours on record" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=a7406ab2" alt="Steam games: Overwatch®, 1,117 hours on record, 3.7 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks; Call of Duty: Black Ops II - Multiplayer, 9.8 hours on record, 0.0 in the last 2 weeks; Call of Duty: Black Ops II, 4.4 hours on record, 0.0 in the last 2 weeks; Crusader Kings III, 1,567 hours on record" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
-1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,117 hrs on record, 3.6 hrs in the last 2 weeks
+1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,117 hrs on record, 3.7 hrs in the last 2 weeks
 2. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.5 hrs in the last 2 weeks
 3. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,073 hrs on record, 1.3 hrs in the last 2 weeks
 4. [**Call of Duty: Black Ops II - Multiplayer**](https://store.steampowered.com/app/202990): 9.8 hrs on record, 0.0 hrs in the last 2 weeks
