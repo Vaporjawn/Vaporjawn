@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=8161494e" alt="Victor Williams&#39;s GitHub stats: 37 stars, 19,982 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=d981888e" alt="Victor Williams&#39;s GitHub stats: 37 stars, 20,058 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=469989f6" alt="GitHub contribution streak: 31,812 total contributions, 486 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=fd06d7f0" alt="GitHub contribution streak: 31,888 total contributions, 486 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=7cdecc13" alt="Top artists over the last 30 days: Men I Trust, 150 plays; Future, 114 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; nettspend, 73 plays; Saturn Genesis, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=f87b509b" alt="Top artists over the last 30 days: Men I Trust, 150 plays; Future, 114 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; nettspend, 73 plays; Saturn Genesis, 70 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
@@ -81,7 +81,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=832c2870" alt="Steam games: Overwatch®, 1,120 hours on record, 6.7 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks; Bloons TD 6, 19 hours on record, 0.1 in the last 2 weeks; Call of Duty: Black Ops II - Multiplayer, 9.8 hours on record, 0.0 in the last 2 weeks; Retrowave, 0.1 hours on record, 0.0 in the last 2 weeks" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=3e5802f1" alt="Steam games: Overwatch®, 1,120 hours on record, 6.7 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks; Startup Company, 20 hours on record, 0.2 in the last 2 weeks; Bloons TD 6, 19 hours on record, 0.1 in the last 2 weeks; Call of Duty: Black Ops II - Multiplayer, 9.8 hours on record, 0.0 in the last 2 weeks" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
@@ -89,9 +89,9 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,120 hrs on record, 6.7 hrs in the last 2 weeks
 2. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.5 hrs in the last 2 weeks
 3. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,073 hrs on record, 1.3 hrs in the last 2 weeks
-4. [**Bloons TD 6**](https://store.steampowered.com/app/960090): 19 hrs on record, 0.1 hrs in the last 2 weeks
-5. [**Call of Duty: Black Ops II - Multiplayer**](https://store.steampowered.com/app/202990): 9.8 hrs on record, 0.0 hrs in the last 2 weeks
-6. [**Retrowave**](https://store.steampowered.com/app/1239690): 0.1 hrs on record, 0.0 hrs in the last 2 weeks
+4. [**Startup Company**](https://store.steampowered.com/app/606800): 20 hrs on record, 0.2 hrs in the last 2 weeks
+5. [**Bloons TD 6**](https://store.steampowered.com/app/960090): 19 hrs on record, 0.1 hrs in the last 2 weeks
+6. [**Call of Duty: Black Ops II - Multiplayer**](https://store.steampowered.com/app/202990): 9.8 hrs on record, 0.0 hrs in the last 2 weeks
 
 </details>
 <!-- STEAM_GAMES:END -->
@@ -103,10 +103,10 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 ### 🛠️ Recently active repositories
 
 <!-- RECENT_REPOS:START -->
-- [**awesome-genealogy-dev**](https://github.com/Vaporjawn/awesome-genealogy-dev): Awesome list of verified GEDCOM parsers, family tree chart libraries, genealogy APIs \(FamilySearch, WikiTree, Geni, archives\), DNA tools, historical OCR/HTR, gazetteers, schemas and specs for genealogy developers. [![Updated Dec 14, 2026](https://img.shields.io/badge/Dec_14%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-genealogy-dev/commits) <sub>Python</sub>
-- [**heat**](https://github.com/Vaporjawn/heat): Why is my Mac hot? One command shows thermal pressure, fans and the process tree behind the heat, and can throttle the culprits. [![Updated Dec 14, 2026](https://img.shields.io/badge/Dec_14%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/heat/commits) <sub>Rust</sub>
-- [**eslint-plugin-one-function-per-file**](https://github.com/Vaporjawn/eslint-plugin-one-function-per-file): ESLint plugin and preset: one function per file, const arrow functions only, and a TSDoc comment on every named function. [![Updated Dec 11, 2026](https://img.shields.io/badge/Dec_11%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/eslint-plugin-one-function-per-file/commits) <sub>TypeScript</sub>
-- [**extension-stale-check**](https://github.com/Vaporjawn/extension-stale-check): Detect a stale Chrome extension: compare the manifest the browser loaded against dist/ on disk, in a Playwright run or in your real Chrome profile. [![Updated Dec 11, 2026](https://img.shields.io/badge/Dec_11%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/extension-stale-check/commits) <sub>TypeScript</sub>
+- [**heat**](https://github.com/Vaporjawn/heat): Why is my Mac hot? One command shows thermal pressure, fans and the process tree behind the heat, and can throttle the culprits. [![Updated Dec 18, 2026](https://img.shields.io/badge/Dec_18%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/heat/commits) <sub>Rust</sub>
+- [**eslint-plugin-one-function-per-file**](https://github.com/Vaporjawn/eslint-plugin-one-function-per-file): ESLint plugin and preset: one function per file, const arrow functions only, and a TSDoc comment on every named function. [![Updated Dec 18, 2026](https://img.shields.io/badge/Dec_18%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/eslint-plugin-one-function-per-file/commits) <sub>TypeScript</sub>
+- [**extension-stale-check**](https://github.com/Vaporjawn/extension-stale-check): Detect a stale Chrome extension: compare the manifest the browser loaded against dist/ on disk, in a Playwright run or in your real Chrome profile. [![Updated Dec 18, 2026](https://img.shields.io/badge/Dec_18%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/extension-stale-check/commits) <sub>TypeScript</sub>
+- [**awesome-genealogy-dev**](https://github.com/Vaporjawn/awesome-genealogy-dev): Awesome list of verified GEDCOM parsers, family tree chart libraries, genealogy APIs \(FamilySearch, WikiTree, Geni, archives\), DNA tools, historical OCR/HTR, gazetteers, schemas and specs for genealogy developers. [![Updated Dec 18, 2026](https://img.shields.io/badge/Dec_18%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-genealogy-dev/commits) <sub>Python</sub>
 - [**awesome-esports-apis**](https://github.com/Vaporjawn/awesome-esports-apis): Curated esports and game stats APIs: Riot, Valve, Blizzard, PandaScore, Liquipedia, OpenDota, STRATZ, SDKs, bots and datasets for League of Legends, Dota 2, VALORANT, CS2 and more. [![Updated Dec 11, 2026](https://img.shields.io/badge/Dec_11%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-esports-apis/commits) <sub>JavaScript</sub>
 <!-- RECENT_REPOS:END -->
 
