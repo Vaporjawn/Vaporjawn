@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=f4948405" alt="Victor Williams&#39;s GitHub stats: 37 stars, 20,421 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=65deafe3" alt="Victor Williams&#39;s GitHub stats: 37 stars, 20,487 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=7d1a26a0" alt="GitHub contribution streak: 32,255 total contributions, 489 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=99eb9145" alt="GitHub contribution streak: 32,321 total contributions, 489 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=271ad271" alt="Top artists over the last 30 days: Men I Trust, 148 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; Future, 81 plays; nettspend, 73 plays; Saturn Genesis, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=7e140541" alt="Top artists over the last 30 days: Men I Trust, 148 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; Future, 81 plays; nettspend, 73 plays; Saturn Genesis, 70 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
@@ -103,10 +103,10 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 ### 🛠️ Recently active repositories
 
 <!-- RECENT_REPOS:START -->
+- [**awesome-genealogy-dev**](https://github.com/Vaporjawn/awesome-genealogy-dev): Awesome list of verified GEDCOM parsers, family tree chart libraries, genealogy APIs \(FamilySearch, WikiTree, Geni, archives\), DNA tools, historical OCR/HTR, gazetteers, schemas and specs for genealogy developers. [![Updated Dec 21, 2026](https://img.shields.io/badge/Dec_21%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-genealogy-dev/commits) <sub>Python</sub>
 - [**heat**](https://github.com/Vaporjawn/heat): Why is my Mac hot? One command shows thermal pressure, fans and the process tree behind the heat, and can throttle the culprits. [![Updated Dec 18, 2026](https://img.shields.io/badge/Dec_18%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/heat/commits) <sub>Rust</sub>
 - [**eslint-plugin-one-function-per-file**](https://github.com/Vaporjawn/eslint-plugin-one-function-per-file): ESLint plugin and preset: one function per file, const arrow functions only, and a TSDoc comment on every named function. [![Updated Dec 18, 2026](https://img.shields.io/badge/Dec_18%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/eslint-plugin-one-function-per-file/commits) <sub>TypeScript</sub>
 - [**extension-stale-check**](https://github.com/Vaporjawn/extension-stale-check): Detect a stale Chrome extension: compare the manifest the browser loaded against dist/ on disk, in a Playwright run or in your real Chrome profile. [![Updated Dec 18, 2026](https://img.shields.io/badge/Dec_18%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/extension-stale-check/commits) <sub>TypeScript</sub>
-- [**awesome-genealogy-dev**](https://github.com/Vaporjawn/awesome-genealogy-dev): Awesome list of verified GEDCOM parsers, family tree chart libraries, genealogy APIs \(FamilySearch, WikiTree, Geni, archives\), DNA tools, historical OCR/HTR, gazetteers, schemas and specs for genealogy developers. [![Updated Dec 18, 2026](https://img.shields.io/badge/Dec_18%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-genealogy-dev/commits) <sub>Python</sub>
 - [**awesome-esports-apis**](https://github.com/Vaporjawn/awesome-esports-apis): Curated esports and game stats APIs: Riot, Valve, Blizzard, PandaScore, Liquipedia, OpenDota, STRATZ, SDKs, bots and datasets for League of Legends, Dota 2, VALORANT, CS2 and more. [![Updated Dec 11, 2026](https://img.shields.io/badge/Dec_11%2C_2026-30363d?style=flat-square)](https://github.com/Vaporjawn/awesome-esports-apis/commits) <sub>JavaScript</sub>
 <!-- RECENT_REPOS:END -->
 
