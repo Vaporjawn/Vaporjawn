@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=5f077d03" alt="Victor Williams&#39;s GitHub stats: 37 stars, 20,561 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=dc44b255" alt="Victor Williams&#39;s GitHub stats: 37 stars, 20,633 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=1288a1de" alt="GitHub contribution streak: 32,409 total contributions, 490 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=05bd19b8" alt="GitHub contribution streak: 32,481 total contributions, 491 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=8cf04b17" alt="Top artists over the last 30 days: Men I Trust, 148 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 97 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; nettspend, 81 plays; Saturn Genesis, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=7bbe66df" alt="Top artists over the last 30 days: Men I Trust, 148 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 97 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; nettspend, 82 plays; Saturn Genesis, 70 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
@@ -74,7 +74,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 4. [**saib.**](https://www.last.fm/music/saib.): 97 plays
 5. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 90 plays
 6. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 86 plays
-7. [**nettspend**](https://www.last.fm/music/nettspend): 81 plays
+7. [**nettspend**](https://www.last.fm/music/nettspend): 82 plays
 8. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 70 plays
 
 </details>
@@ -131,7 +131,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <div align="center">
 
-<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=c8899e74" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
+<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=4e195dec" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
 <img src="./assets/lines-of-code-languages.svg?v=a40b58c7" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
