@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=fe3a7258" alt="Victor Williams&#39;s GitHub stats: 37 stars, 20,652 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=b59f80f8" alt="Victor Williams&#39;s GitHub stats: 37 stars, 20,778 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=d16f15b8" alt="GitHub contribution streak: 32,500 total contributions, 491 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=a6cf619d" alt="GitHub contribution streak: 32,626 total contributions, 491 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,14 +63,14 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=4eac907d" alt="Top artists over the last 30 days: Men I Trust, 148 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 97 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; nettspend, 82 plays; Saturn Genesis, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=0e2dd77d" alt="Top artists over the last 30 days: Men I Trust, 148 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 98 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; nettspend, 82 plays; Saturn Genesis, 70 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
 1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 148 plays
 2. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
-3. [**Future**](https://www.last.fm/music/Future): 97 plays
+3. [**Future**](https://www.last.fm/music/Future): 98 plays
 4. [**saib.**](https://www.last.fm/music/saib.): 97 plays
 5. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 90 plays
 6. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 86 plays
