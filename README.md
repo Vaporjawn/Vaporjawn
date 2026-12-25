@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=f5339f84" alt="Victor Williams&#39;s GitHub stats: 37 stars, 22,850 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=cd31f7f4" alt="Victor Williams&#39;s GitHub stats: 37 stars, 23,067 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=87a73a05" alt="GitHub contribution streak: 34,704 total contributions, 493 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=1d70050b" alt="GitHub contribution streak: 34,921 total contributions, 493 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=b4a54239" alt="Top artists over the last 30 days: Men I Trust, 151 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 98 plays; saib., 97 plays; sleepdealer, 90 plays; nettspend, 86 plays; Drake, 70 plays; Saturn Genesis, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=da5bef6e" alt="Top artists over the last 30 days: Men I Trust, 151 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 98 plays; saib., 97 plays; sleepdealer, 90 plays; nettspend, 86 plays; Drake, 70 plays; Saturn Genesis, 70 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
