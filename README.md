@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=132c5419" alt="Victor Williams&#39;s GitHub stats: 37 stars, 21,449 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=c18e2887" alt="Victor Williams&#39;s GitHub stats: 37 stars, 21,468 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=b5198b67" alt="GitHub contribution streak: 33,301 total contributions, 492 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=f629c51d" alt="GitHub contribution streak: 33,322 total contributions, 493 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=91930328" alt="Top artists over the last 30 days: Men I Trust, 151 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 97 plays; saib., 97 plays; sleepdealer, 90 plays; Luxury Elite, 86 plays; nettspend, 83 plays; Saturn Genesis, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=062a3445" alt="Top artists over the last 30 days: Men I Trust, 151 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 97 plays; saib., 97 plays; sleepdealer, 90 plays; nettspend, 83 plays; Saturn Genesis, 70 plays; Luxury Elite, 68 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
@@ -73,9 +73,9 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 3. [**Future**](https://www.last.fm/music/Future): 97 plays
 4. [**saib.**](https://www.last.fm/music/saib.): 97 plays
 5. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 90 plays
-6. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 86 plays
-7. [**nettspend**](https://www.last.fm/music/nettspend): 83 plays
-8. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 70 plays
+6. [**nettspend**](https://www.last.fm/music/nettspend): 83 plays
+7. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 70 plays
+8. [**Luxury Elite**](https://www.last.fm/music/Luxury+Elite): 68 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
