@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=37b00622" alt="Victor Williams&#39;s GitHub stats: 37 stars, 23,233 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=c762fc89" alt="Victor Williams&#39;s GitHub stats: 37 stars, 23,240 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=155c5437" alt="GitHub contribution streak: 35,110 total contributions, 493 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=15d2d8aa" alt="GitHub contribution streak: 35,117 total contributions, 494 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,32 +63,32 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=6741681f" alt="Top artists over the last 30 days: Men I Trust, 154 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 101 plays; saib., 97 plays; nettspend, 94 plays; sleepdealer, 90 plays; Drake, 76 plays; Saturn Genesis, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=e79953f8" alt="Top artists over the last 30 days: Men I Trust, 153 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 101 plays; saib., 97 plays; nettspend, 94 plays; sleepdealer, 90 plays; Drake, 76 plays; Saturn Genesis, 65 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
-1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 154 plays
+1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 153 plays
 2. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
 3. [**Future**](https://www.last.fm/music/Future): 101 plays
 4. [**saib.**](https://www.last.fm/music/saib.): 97 plays
 5. [**nettspend**](https://www.last.fm/music/nettspend): 94 plays
 6. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 90 plays
 7. [**Drake**](https://www.last.fm/music/Drake): 76 plays
-8. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 70 plays
+8. [**Saturn Genesis**](https://www.last.fm/music/Saturn+Genesis): 65 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=3e5802f1" alt="Steam games: Overwatch®, 1,120 hours on record, 6.7 in the last 2 weeks; Frostpunk, 13 hours on record, 1.5 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks; Startup Company, 20 hours on record, 0.2 in the last 2 weeks; Bloons TD 6, 19 hours on record, 0.1 in the last 2 weeks; Call of Duty: Black Ops II - Multiplayer, 9.8 hours on record, 0.0 in the last 2 weeks" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=af6bd161" alt="Steam games: Overwatch®, 1,120 hours on record, 6.7 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record, 1.3 in the last 2 weeks; Frostpunk, 13 hours on record, 0.3 in the last 2 weeks; Startup Company, 20 hours on record, 0.2 in the last 2 weeks; Bloons TD 6, 19 hours on record, 0.1 in the last 2 weeks; Call of Duty: Black Ops II - Multiplayer, 9.8 hours on record, 0.0 in the last 2 weeks" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
 1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,120 hrs on record, 6.7 hrs in the last 2 weeks
-2. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 1.5 hrs in the last 2 weeks
-3. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,073 hrs on record, 1.3 hrs in the last 2 weeks
+2. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,073 hrs on record, 1.3 hrs in the last 2 weeks
+3. [**Frostpunk**](https://store.steampowered.com/app/323190): 13 hrs on record, 0.3 hrs in the last 2 weeks
 4. [**Startup Company**](https://store.steampowered.com/app/606800): 20 hrs on record, 0.2 hrs in the last 2 weeks
 5. [**Bloons TD 6**](https://store.steampowered.com/app/960090): 19 hrs on record, 0.1 hrs in the last 2 weeks
 6. [**Call of Duty: Black Ops II - Multiplayer**](https://store.steampowered.com/app/202990): 9.8 hrs on record, 0.0 hrs in the last 2 weeks
