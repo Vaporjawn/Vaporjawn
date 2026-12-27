@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=a0ea2b35" alt="Victor Williams&#39;s GitHub stats: 37 stars, 23,252 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=7c819242" alt="Victor Williams&#39;s GitHub stats: 37 stars, 23,278 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=cfd72dac" alt="GitHub contribution streak: 35,129 total contributions, 494 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=f14d7455" alt="GitHub contribution streak: 35,156 total contributions, 494 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,19 +63,19 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=76c0befa" alt="Top artists over the last 30 days: Men I Trust, 145 plays; TVVIN_PINEZ_M4LL, 102 plays; Future, 101 plays; saib., 97 plays; nettspend, 94 plays; sleepdealer, 90 plays; Drake, 76 plays; Playboi Carti, 64 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=ba8035ba" alt="Top artists over the last 30 days: Men I Trust, 146 plays; Future, 104 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 97 plays; nettspend, 94 plays; sleepdealer, 90 plays; Drake, 76 plays; Playboi Carti, 66 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
-1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 145 plays
-2. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
-3. [**Future**](https://www.last.fm/music/Future): 101 plays
+1. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 146 plays
+2. [**Future**](https://www.last.fm/music/Future): 104 plays
+3. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
 4. [**saib.**](https://www.last.fm/music/saib.): 97 plays
 5. [**nettspend**](https://www.last.fm/music/nettspend): 94 plays
 6. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 90 plays
 7. [**Drake**](https://www.last.fm/music/Drake): 76 plays
-8. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 64 plays
+8. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 66 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
