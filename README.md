@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=bef4c8fd" alt="Victor Williams&#39;s GitHub stats: 37 stars, 24,358 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=f69144bf" alt="Victor Williams&#39;s GitHub stats: 37 stars, 24,626 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=abe2748c" alt="GitHub contribution streak: 36,243 total contributions, 497 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=c2045c19" alt="GitHub contribution streak: 36,511 total contributions, 497 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,35 +63,35 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=8400e3e6" alt="Top artists over the last 30 days: Future, 139 plays; TVVIN_PINEZ_M4LL, 102 plays; saib., 97 plays; Drake, 94 plays; nettspend, 93 plays; sleepdealer, 90 plays; 猫 シ Corp., 80 plays; Playboi Carti, 76 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=76ebdb2e" alt="Top artists over the last 30 days: Future, 140 plays; TVVIN_PINEZ_M4LL, 102 plays; Drake, 99 plays; saib., 97 plays; nettspend, 93 plays; sleepdealer, 90 plays; 猫 シ Corp., 80 plays; Playboi Carti, 77 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
-1. [**Future**](https://www.last.fm/music/Future): 139 plays
+1. [**Future**](https://www.last.fm/music/Future): 140 plays
 2. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
-3. [**saib.**](https://www.last.fm/music/saib.): 97 plays
-4. [**Drake**](https://www.last.fm/music/Drake): 94 plays
+3. [**Drake**](https://www.last.fm/music/Drake): 99 plays
+4. [**saib.**](https://www.last.fm/music/saib.): 97 plays
 5. [**nettspend**](https://www.last.fm/music/nettspend): 93 plays
 6. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 90 plays
 7. [**猫 シ Corp.**](https://www.last.fm/music/%E7%8C%AB+%E3%82%B7+Corp.): 80 plays
-8. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 76 plays
+8. [**Playboi Carti**](https://www.last.fm/music/Playboi+Carti): 77 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=d5304abe" alt="Steam games: Overwatch®, 1,120 hours on record, 4.7 in the last 2 weeks; Startup Company, 20 hours on record, 0.2 in the last 2 weeks; Bloons TD 6, 19 hours on record, 0.1 in the last 2 weeks; Retrowave, 0.1 hours on record, 0.0 in the last 2 weeks; Flower, 0.0 hours on record, 0.0 in the last 2 weeks; Crusader Kings III, 1,567 hours on record" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=714702a4" alt="Steam games: Overwatch®, 1,120 hours on record, 3.0 in the last 2 weeks; Farlight 84, 229 hours on record, 2.7 in the last 2 weeks; Crusader Kings III, 1,568 hours on record, 1.0 in the last 2 weeks; Startup Company, 20 hours on record, 0.2 in the last 2 weeks; Bloons TD 6, 19 hours on record, 0.1 in the last 2 weeks; Retrowave, 0.1 hours on record, 0.0 in the last 2 weeks" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
-1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,120 hrs on record, 4.7 hrs in the last 2 weeks
-2. [**Startup Company**](https://store.steampowered.com/app/606800): 20 hrs on record, 0.2 hrs in the last 2 weeks
-3. [**Bloons TD 6**](https://store.steampowered.com/app/960090): 19 hrs on record, 0.1 hrs in the last 2 weeks
-4. [**Retrowave**](https://store.steampowered.com/app/1239690): 0.1 hrs on record, 0.0 hrs in the last 2 weeks
-5. [**Flower**](https://store.steampowered.com/app/966330): 0.0 hrs on record, 0.0 hrs in the last 2 weeks
-6. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,567 hrs on record
+1. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,120 hrs on record, 3.0 hrs in the last 2 weeks
+2. [**Farlight 84**](https://store.steampowered.com/app/1928420): 229 hrs on record, 2.7 hrs in the last 2 weeks
+3. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,568 hrs on record, 1.0 hrs in the last 2 weeks
+4. [**Startup Company**](https://store.steampowered.com/app/606800): 20 hrs on record, 0.2 hrs in the last 2 weeks
+5. [**Bloons TD 6**](https://store.steampowered.com/app/960090): 19 hrs on record, 0.1 hrs in the last 2 weeks
+6. [**Retrowave**](https://store.steampowered.com/app/1239690): 0.1 hrs on record, 0.0 hrs in the last 2 weeks
 
 </details>
 <!-- STEAM_GAMES:END -->
@@ -131,7 +131,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 
 <div align="center">
 
-<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=a35600ba" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
+<a href="https://wakatime.com/@Vaporjawn"><img src="./assets/wakatime-languages.svg?v=fb7a784c" alt="Languages by coding time on WakaTime, all time, excluding unclassified time" width="800"></a>
 
 <img src="./assets/lines-of-code-languages.svg?v=a40b58c7" alt="Languages by lines of code across public and private repositories, excluding docs and data files" width="800">
 
