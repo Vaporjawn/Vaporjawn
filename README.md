@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=bc051a08" alt="Victor Williams&#39;s GitHub stats: 37 stars, 24,840 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=dbbca900" alt="Victor Williams&#39;s GitHub stats: 37 stars, 24,982 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=d33da117" alt="GitHub contribution streak: 36,725 total contributions, 497 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=b4526b11" alt="GitHub contribution streak: 36,871 total contributions, 498 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,35 +63,35 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=f95fc882" alt="Top artists over the last 30 days: Future, 141 plays; Drake, 102 plays; TVVIN_PINEZ_M4LL, 102 plays; nettspend, 93 plays; sleepdealer, 90 plays; saib., 84 plays; 猫 シ Corp., 80 plays; Men I Trust, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=b776905e" alt="Top artists over the last 30 days: Future, 144 plays; Drake, 102 plays; TVVIN_PINEZ_M4LL, 102 plays; 猫 シ Corp., 95 plays; nettspend, 93 plays; sleepdealer, 90 plays; saib., 84 plays; Men I Trust, 75 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
-1. [**Future**](https://www.last.fm/music/Future): 141 plays
+1. [**Future**](https://www.last.fm/music/Future): 144 plays
 2. [**Drake**](https://www.last.fm/music/Drake): 102 plays
 3. [**TVVIN\_PINEZ\_M4LL**](https://www.last.fm/music/TVVIN_PINEZ_M4LL): 102 plays
-4. [**nettspend**](https://www.last.fm/music/nettspend): 93 plays
-5. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 90 plays
-6. [**saib.**](https://www.last.fm/music/saib.): 84 plays
-7. [**猫 シ Corp.**](https://www.last.fm/music/%E7%8C%AB+%E3%82%B7+Corp.): 80 plays
-8. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 70 plays
+4. [**猫 シ Corp.**](https://www.last.fm/music/%E7%8C%AB+%E3%82%B7+Corp.): 95 plays
+5. [**nettspend**](https://www.last.fm/music/nettspend): 93 plays
+6. [**sleepdealer**](https://www.last.fm/music/sleepdealer): 90 plays
+7. [**saib.**](https://www.last.fm/music/saib.): 84 plays
+8. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 75 plays
 
 </details>
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=0cd0650a" alt="Steam games: Crusader Kings III, 1,583 hours on record, 16 in the last 2 weeks; Overwatch®, 1,120 hours on record, 3.0 in the last 2 weeks; Farlight 84, 229 hours on record, 2.7 in the last 2 weeks; Startup Company, 20 hours on record, 0.2 in the last 2 weeks; Bloons TD 6, 19 hours on record, 0.1 in the last 2 weeks; Retrowave, 0.1 hours on record, 0.0 in the last 2 weeks" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=086be3d4" alt="Steam games: Crusader Kings III, 1,588 hours on record, 21 in the last 2 weeks; Overwatch®, 1,122 hours on record, 4.5 in the last 2 weeks; Farlight 84, 229 hours on record, 2.7 in the last 2 weeks; Startup Company, 20 hours on record, 0.2 in the last 2 weeks; Bloons TD 6, 19 hours on record, 0.1 in the last 2 weeks; Victoria 3, 612 hours on record, 0.1 in the last 2 weeks" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
-1. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,583 hrs on record, 16 hrs in the last 2 weeks
-2. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,120 hrs on record, 3.0 hrs in the last 2 weeks
+1. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,588 hrs on record, 21 hrs in the last 2 weeks
+2. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,122 hrs on record, 4.5 hrs in the last 2 weeks
 3. [**Farlight 84**](https://store.steampowered.com/app/1928420): 229 hrs on record, 2.7 hrs in the last 2 weeks
 4. [**Startup Company**](https://store.steampowered.com/app/606800): 20 hrs on record, 0.2 hrs in the last 2 weeks
 5. [**Bloons TD 6**](https://store.steampowered.com/app/960090): 19 hrs on record, 0.1 hrs in the last 2 weeks
-6. [**Retrowave**](https://store.steampowered.com/app/1239690): 0.1 hrs on record, 0.0 hrs in the last 2 weeks
+6. [**Victoria 3**](https://store.steampowered.com/app/529340): 612 hrs on record, 0.1 hrs in the last 2 weeks
 
 </details>
 <!-- STEAM_GAMES:END -->
