@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=2f785583" alt="Victor Williams&#39;s GitHub stats: 37 stars, 25,763 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=6427c5f2" alt="Victor Williams&#39;s GitHub stats: 37 stars, 25,764 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=0ffc3e99" alt="GitHub contribution streak: 37,657 total contributions, 499 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=a1cf51fb" alt="GitHub contribution streak: 37,658 total contributions, 500 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,15 +63,15 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=4e31b511" alt="Top artists over the last 30 days: Future, 144 plays; Drake, 96 plays; 猫 シ Corp., 95 plays; nettspend, 88 plays; saib., 81 plays; Men I Trust, 72 plays; Lil Uzi Vert, 70 plays; Yeat, 70 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=6e53f4bb" alt="Top artists over the last 30 days: Future, 144 plays; 猫 シ Corp., 95 plays; nettspend, 88 plays; Drake, 81 plays; saib., 81 plays; Men I Trust, 72 plays; Lil Uzi Vert, 70 plays; Yeat, 70 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
 
 1. [**Future**](https://www.last.fm/music/Future): 144 plays
-2. [**Drake**](https://www.last.fm/music/Drake): 96 plays
-3. [**猫 シ Corp.**](https://www.last.fm/music/%E7%8C%AB+%E3%82%B7+Corp.): 95 plays
-4. [**nettspend**](https://www.last.fm/music/nettspend): 88 plays
+2. [**猫 シ Corp.**](https://www.last.fm/music/%E7%8C%AB+%E3%82%B7+Corp.): 95 plays
+3. [**nettspend**](https://www.last.fm/music/nettspend): 88 plays
+4. [**Drake**](https://www.last.fm/music/Drake): 81 plays
 5. [**saib.**](https://www.last.fm/music/saib.): 81 plays
 6. [**Men I Trust**](https://www.last.fm/music/Men+I+Trust): 72 plays
 7. [**Lil Uzi Vert**](https://www.last.fm/music/Lil+Uzi+Vert): 70 plays
