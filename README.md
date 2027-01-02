@@ -48,12 +48,12 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <tr>
 <td width="50%">
 
-<img src="./assets/github-stats.svg?v=c421e8bc" alt="Victor Williams&#39;s GitHub stats: 37 stars, 25,778 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
+<img src="./assets/github-stats.svg?v=ef04d19d" alt="Victor Williams&#39;s GitHub stats: 37 stars, 25,779 contributions in the last year, 172 pull requests, 96 issues, 132 public repositories" width="100%">
 
 </td>
 <td width="50%">
 
-<img src="./assets/github-streak.svg?v=b887bebb" alt="GitHub contribution streak: 37,677 total contributions, 500 day current streak, 858 day longest streak" width="100%">
+<img src="./assets/github-streak.svg?v=85178483" alt="GitHub contribution streak: 37,678 total contributions, 501 day current streak, 858 day longest streak" width="100%">
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 </div>
 
 <!-- TOP_ARTISTS:START -->
-<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=b120cd89" alt="Top artists over the last 30 days: Future, 141 plays; 猫 シ Corp., 95 plays; nettspend, 88 plays; Drake, 82 plays; saib., 81 plays; Playboi Carti, 74 plays; Lil Uzi Vert, 70 plays; Yeat, 69 plays" width="100%"></a>
+<a href="https://www.last.fm/user/Vaporjawn/library/artists?date_preset=LAST_30_DAYS"><img src="./assets/top-artists.svg?v=7faa7c99" alt="Top artists over the last 30 days: Future, 141 plays; 猫 シ Corp., 95 plays; nettspend, 88 plays; Drake, 82 plays; saib., 81 plays; Playboi Carti, 74 plays; Lil Uzi Vert, 70 plays; Yeat, 69 plays" width="100%"></a>
 
 <details>
 <summary>Artist list (from <a href="https://www.last.fm/user/Vaporjawn">Last.fm</a>)</summary>
@@ -81,14 +81,14 @@ Hi, I'm Victor, a full-stack engineer from Philadelphia. I build with <a href="h
 <!-- TOP_ARTISTS:END -->
 
 <!-- STEAM_GAMES:START -->
-<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=fd41fd95" alt="Steam games: Crusader Kings III, 1,588 hours on record, 21 in the last 2 weeks; Overwatch®, 1,140 hours on record, 20 in the last 2 weeks; Farlight 84, 229 hours on record, 2.7 in the last 2 weeks; Victoria 3, 612 hours on record, 0.1 in the last 2 weeks; Flower, 0.0 hours on record, 0.0 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record" width="100%"></a>
+<a href="https://steamcommunity.com/id/vaporjawn"><img src="./assets/steam-games.svg?v=d91efc0d" alt="Steam games: Crusader Kings III, 1,588 hours on record, 21 in the last 2 weeks; Overwatch®, 1,140 hours on record, 20 in the last 2 weeks; Farlight 84, 229 hours on record, 3.1 in the last 2 weeks; Victoria 3, 612 hours on record, 0.1 in the last 2 weeks; Flower, 0.0 hours on record, 0.0 in the last 2 weeks; Sid Meier&#39;s Civilization VI, 1,073 hours on record" width="100%"></a>
 
 <details>
 <summary>Game list (from <a href="https://steamcommunity.com/id/vaporjawn">Steam</a>)</summary>
 
 1. [**Crusader Kings III**](https://store.steampowered.com/app/1158310): 1,588 hrs on record, 21 hrs in the last 2 weeks
 2. [**Overwatch®**](https://store.steampowered.com/app/2357570): 1,140 hrs on record, 20 hrs in the last 2 weeks
-3. [**Farlight 84**](https://store.steampowered.com/app/1928420): 229 hrs on record, 2.7 hrs in the last 2 weeks
+3. [**Farlight 84**](https://store.steampowered.com/app/1928420): 229 hrs on record, 3.1 hrs in the last 2 weeks
 4. [**Victoria 3**](https://store.steampowered.com/app/529340): 612 hrs on record, 0.1 hrs in the last 2 weeks
 5. [**Flower**](https://store.steampowered.com/app/966330): 0.0 hrs on record, 0.0 hrs in the last 2 weeks
 6. [**Sid Meier's Civilization VI**](https://store.steampowered.com/app/289070): 1,073 hrs on record
